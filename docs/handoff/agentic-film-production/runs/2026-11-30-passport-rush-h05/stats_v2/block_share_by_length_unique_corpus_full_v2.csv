@@ -1,0 +1,4 @@
+band,n_unique,animation_principles,lighting,camera_optics,shot_action_timing,references_identity,environment,physics,style_render,audio_voice,negatives_locks,other
+lt4k,663,0.055,0.1,0.17,0.111,0.215,0.026,0.018,0.039,0.014,0.019,0.234
+4k-12k,341,0.073,0.07,0.101,0.225,0.265,0.011,0.038,0.033,0.034,0.036,0.113
+ge12k,241,0.068,0.069,0.109,0.306,0.229,0.021,0.03,0.022,0.027,0.04,0.078

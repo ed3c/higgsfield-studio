@@ -1,0 +1,81 @@
+group,n,models,kinds,len_min,len_p25,len_med,len_p75,len_max,len_mean,trunc_n,trunc_share,langs,fav,liked,date_min,date_max
+(project root),174,seedance_2_5:172;cinematic_studio_image_3d:1;text2image_soul_v2:1,video:172;image:2,0,3679,4102,6936,9870,5566,0,0.0,en:138;cjk:35;none:1,0,0,2026-08-20,2026-09-16
+Art_direction/Assets/1_Characters/Brother,37,seedream_v5_pro:32;text2image_soul_v2:5,image:37,24,26,26,26,1970,259,0,0.0,ru:32;en:5,0,0,2026-08-26,2026-08-26
+Art_direction/Assets/1_Characters/Cat,100,text2image_soul_v2:100,image:100,3,867,867,1137,1162,854,0,0.0,en:100,0,0,2026-08-26,2026-08-26
+Art_direction/Assets/1_Characters/Crawd,88,text2image_soul_v2:88,image:88,2272,2475,2475,2475,2475,2447,0,0.0,en:88,0,0,2026-08-28,2026-08-28
+Art_direction/Assets/1_Characters/Girl,145,seedance_2_5:72;text2image_soul_v2:33;seedream_v5_pro:20;nano_banana_flash:20,image:73;video:72,1659,1659,2027,3728,4257,2816,0,0.0,en:145,0,0,2026-08-21,2026-09-02
+Art_direction/Assets/1_Characters/Girl_test,21,text2image_soul_v2:12;seedream_v5_pro:8;None:1,image:21,0,94,2944,2944,2944,1718,0,0.0,en:12;ru:8;none:1,0,0,2026-08-20,2026-08-21
+Art_direction/Assets/1_Characters/Ninjas,252,text2image_soul_v2:204;seedream_v5_pro:48,image:252,40,3457,3584,3748,4344,2997,0,0.0,en:204;ru:48,0,0,2026-08-26,2026-08-27
+Art_direction/Assets/1_Characters/Ninjas_test,50,text2image_soul_v2:50,image:50,1314,1314,3584,3584,3584,2494,0,0.0,en:50,0,0,2026-08-26,2026-08-26
+Art_direction/Assets/1_Characters/Police,48,text2image_soul_v2:28;seedream_v5_pro:20,image:48,77,77,1726,1726,1726,1042,0,0.0,en:28;ru:20,0,0,2026-08-27,2026-08-27
+Art_direction/Assets/1_Characters/Priest,116,seedance_2_5:48;text2image_soul_v2:40;seedance_2_0:28,video:76;image:40,1345,2016,4457,5134,5134,3804,0,0.0,en:116,0,0,2026-09-01,2026-09-01
+Art_direction/Assets/1_Characters/Taxi Driver,25,text2image_soul_v2:24;nano_banana_pro:1,image:25,54,3208,3208,3307,3307,3129,0,0.0,en:24;ru:1,0,0,2026-08-20,2026-08-26
+Art_direction/Assets/1_Characters/Wife_and_husband,48,text2image_soul_v2:48,image:48,1531,1531,1848,1939,1939,1814,0,0.0,en:48,0,0,2026-08-28,2026-08-28
+Art_direction/Assets/1_Characters/Сheck_in_agents,36,text2image_soul_v2:36,image:36,1063,1063,1063,1276,1276,1134,0,0.0,en:36,0,0,2026-08-27,2026-08-27
+Art_direction/Assets/2_Locations,237,text2image_soul_v2:144;seedream_v5_pro:85;gpt_image_2_5:8,image:237,1380,2284,2380,4159,14318,3996,0,0.0,en:237,0,0,2026-08-20,2026-09-16
+Art_direction/Assets/2_Locations/Registration,120,seedream_v5_pro:120,image:120,1390,1390,2166,2295,2426,1924,0,0.0,en:120,0,0,2026-08-29,2026-08-29
+Art_direction/Assets/2_Locations/Road_1,51,text2image_soul_v2:51,image:51,1977,1983,2019,2167,2167,2062,0,0.0,en:51,0,0,2026-08-20,2026-08-20
+Art_direction/Assets/2_Locations/Road_2,212,text2image_soul_v2:212,image:212,863,1229,1375,2165,2165,1534,0,0.0,en:212,0,0,2026-08-20,2026-08-20
+Art_direction/Assets/2_Locations/Sky,56,text2image_soul_v2:56,image:56,1554,1554,1554,1661,1661,1600,0,0.0,en:56,0,0,2026-09-02,2026-09-02
+Art_direction/Assets/2_Locations/airport,116,text2image_soul_v2:116,image:116,1529,2075,2213,2213,2213,2109,0,0.0,en:116,0,0,2026-09-05,2026-09-05
+Art_direction/Assets/2_Locations/taxi,48,text2image_soul_v2:48,image:48,3112,3323,3911,3976,4290,3766,0,0.0,en:48,0,0,2026-08-21,2026-08-21
+Art_direction/Assets/3_Props/Flowers,36,seedance_2_5:24;text2image_soul_v2:12,video:24;image:12,1529,1529,3791,3872,3872,3064,0,0.0,en:36,0,0,2026-09-03,2026-09-03
+Art_direction/Assets/3_Props/atom_boo,12,text2image_soul_v2:12,image:12,1417,1417,1417,1417,1417,1417,0,0.0,en:12,0,0,2026-08-22,2026-08-22
+Art_direction/Assets/3_Props/atom_boom_2,121,text2image_soul_v2:121,image:121,1417,1417,1417,1582,1582,1482,0,0.0,en:121,0,0,2026-08-22,2026-08-22
+Art_direction/Assets/3_Props/generation,860,text2image_soul_v2:756;seedream_v5_pro:104,image:860,28,2559,3160,3674,5305,2967,0,0.0,en:772;ru:88,0,0,2026-08-25,2026-08-31
+Art_direction/Assets/3_Props/giant_balloon,774,text2image_soul_v2:690;seedream_v5_pro:84,image:774,1030,2438,2633,2635,2957,2480,0,0.0,en:774,0,0,2026-08-28,2026-08-28
+Art_direction/Assets/3_Props/taxi,149,seedream_v5_pro:85;text2image_soul_v2:64,image:149,21,102,170,2095,2655,1029,0,0.0,ru:85;en:64,0,0,2026-08-20,2026-08-27
+Art_direction/Assets/3_Props/taxi_inside,100,seedream_v5_pro:76;text2image_soul_v2:18;gpt_image_2:6,image:100,1760,1920,2115,2482,3430,2267,0,0.0,en:100,0,0,2026-08-21,2026-08-21
+Art_direction/Assets/3_Props/taxi_shakh,328,text2image_soul_v2:328,image:328,569,642,2037,2738,3519,1745,0,0.0,en:328,0,0,2026-08-20,2026-08-20
+Art_direction/Assets/3_Props/title,137,text2image_soul_v2:137,image:137,1860,2150,2202,2355,2856,2297,0,0.0,en:137,0,0,2026-09-22,2026-09-22
+Art_direction/Assets/3_Props/track,48,text2image_soul_v2:40;seedream_v5_pro:8,image:48,53,1081,2486,2694,3327,2156,0,0.0,en:40;ru:8,0,0,2026-08-20,2026-08-20
+Art_direction/Assets/3_Props/track_2,116,text2image_soul_v2:116,image:116,1081,1362,2008,2081,2362,1773,0,0.0,en:116,0,0,2026-08-20,2026-08-20
+Art_direction/Assets/4_Vid_Slop_Check,244,seedance_2_5:232;seedance_2_0:12,video:244,1262,2244,2815,8133,12652,5317,0,0.0,en:219;cjk:25,0,0,2026-08-20,2026-09-15
+Art_direction/Assets/4_Vid_Slop_Check/1,350,seedance_2_5:261;seedream_v5_pro:80;minimax_h3:7;gpt_image_2:2,video:268;image:82,982,2534,3981,5705,16384,5369,32,0.091,en:178;cjk:172,0,0,2026-08-21,2026-08-24
+Art_direction/Assets/4_Vid_Slop_Check/2,68,seedance_2_5:56;seedream_v5_pro:12,video:56;image:12,1262,1349,2487,2774,2830,2207,0,0.0,en:56;cjk:12,0,0,2026-08-21,2026-09-15
+Art_direction/Assets/4_Vid_Slop_Check/3,108,seedance_2_5:108,video:108,9299,10915,11757,14312,16384,12182,8,0.074,en:108,0,0,2026-08-21,2026-08-22
+Art_direction/Assets/4_Vid_Slop_Check/4,598,seedance_2_5:586;seedance_2_0:12,video:598,963,2148,2964,3175,3419,2645,0,0.0,cjk:598,0,0,2026-08-20,2026-08-22
+Seq1_Aeroport,2,seedance_2_5:2,video:2,1042,1042,1042,1042,1246,1144,0,0.0,en:2,0,0,2026-09-14,2026-09-14
+Seq1_Aeroport/1,107,seedance_2_5:107,video:107,4989,16384,16384,16384,16384,16278,106,0.991,en:107,0,0,2026-09-16,2026-09-24
+Seq1_Aeroport/1-13 [593fd6d1],89,seedance_2_5:89,video:89,1431,1579,2267,2900,4083,2443,0,0.0,cjk:81;en:8,0,0,2026-08-26,2026-09-18
+Seq1_Aeroport/1-13 [70248422],240,seedance_2_5:240,video:240,5165,7172,11139,16384,16384,11861,68,0.283,en:240,0,0,2026-08-29,2026-09-22
+Seq1_Aeroport/1-13 [fc3cba6d],414,seedance_2_5:262;seedream_v5_pro:141;wan3_0:3;minimax_h3:3;gpt_image_2:2;minimax_h3_max:2;nano_banana_pro:1,video:270;image:144,16,3040,4243,5885,16384,4713,4,0.01,en:403;ru:7;cjk:4,0,0,2026-08-28,2026-09-17
+Seq1_Aeroport/1-13/REGEN,39,seedance_2_5:39,video:39,1641,4512,5122,6308,6926,5294,0,0.0,en:39,0,0,2026-09-14,2026-09-16
+Seq1_Aeroport/1-14,184,seedance_2_5:184,video:184,1822,2129,2604,2637,3602,2487,0,0.0,cjk:184,0,0,2026-09-03,2026-09-05
+Seq1_Aeroport/14-25,92,seedance_2_5:92,video:92,13505,15391,16384,16384,16384,15711,60,0.652,en:92,0,0,2026-09-03,2026-09-03
+"Seq1_Aeroport/18,20,25",83,seedance_2_5:83,video:83,2367,7019,13014,16124,16384,12022,6,0.072,en:76;cjk:7,0,0,2026-09-03,2026-09-17
+Seq2_TaxiDriver,4,seedance_2_5:4,video:4,3209,3209,3209,3209,3209,3209,0,0.0,en:4,0,0,2026-09-18,2026-09-18
+Seq2_TaxiDriver/sc1,197,seedance_2_5:197,video:197,7715,10621,16384,16384,16384,14128,126,0.64,en:197,0,0,2026-08-21,2026-09-17
+Seq2_TaxiDriver/sc10-11,88,seedance_2_5:88,video:88,10667,10783,12944,15994,15994,13544,0,0.0,en:88,0,0,2026-08-22,2026-08-24
+Seq2_TaxiDriver/sc14 - sc15,112,seedance_2_5:112,video:112,11973,12735,16384,16384,16384,15233,80,0.714,en:112,0,0,2026-08-21,2026-08-22
+Seq2_TaxiDriver/sc16,124,seedance_2_5:124,video:124,2699,13877,14554,15964,15964,14116,0,0.0,en:123;cjk:1,0,0,2026-08-21,2026-08-22
+Seq2_TaxiDriver/sc17,319,seedance_2_5:300;nano_banana_pro:18;cinematic_video_relight:1,video:301;image:18,0,2587,3370,3847,9202,3257,0,0.0,cjk:291;en:17;ru:10;none:1,0,0,2026-08-22,2026-09-18
+Seq2_TaxiDriver/sc18,278,seedance_2_5:278,video:278,5420,7269,7482,11251,12769,8780,0,0.0,en:278,0,0,2026-08-22,2026-08-22
+Seq2_TaxiDriver/sc2,153,seedance_2_5:144;seedream_v5_pro:8;gpt_image_2:1,video:144;image:9,630,1427,2905,5873,7343,3672,0,0.0,en:121;cjk:32,0,0,2026-08-21,2026-08-22
+Seq2_TaxiDriver/sc3,150,seedance_2_5:150,video:150,7456,9231,13150,15297,16384,12538,38,0.253,en:150,0,0,2026-08-22,2026-08-22
+Seq2_TaxiDriver/sc5,236,seedance_2_5:236,video:236,2225,8621,10984,15778,16384,10559,51,0.216,cjk:154;en:82,0,0,2026-08-22,2026-08-22
+Seq2_TaxiDriver/sc6,32,seedance_2_5:32,video:32,10099,10099,10099,16384,16384,12483,12,0.375,en:32,0,0,2026-08-21,2026-08-21
+Seq2_TaxiDriver/sc7 - sc9,354,seedance_2_5:354,video:354,984,3121,3269,3580,5573,3240,0,0.0,cjk:338;en:16,0,0,2026-08-21,2026-08-22
+Seq2_TaxiDriver/sc8,80,seedance_2_5:80,video:80,14496,15835,16304,16384,16384,16168,27,0.338,en:80,0,0,2026-08-22,2026-08-22
+Seq3_Cop,4,seedance_2_5:4,video:4,1486,1486,1486,1486,1486,1486,0,0.0,cjk:4,0,0,2026-09-01,2026-09-01
+Seq3_Cop/1-13,75,seedance_2_5:75,video:75,8763,12145,13049,15355,16384,13700,13,0.173,en:75,0,0,2026-08-31,2026-09-16
+Seq3_Cop/11-25,79,seedance_2_5:79,video:79,9888,14318,15975,16384,16384,14891,27,0.342,en:79,0,0,2026-09-03,2026-09-03
+Seq3_Cop/13-26,620,seedance_2_5:620,video:620,1124,2048,2784,3199,4018,2692,0,0.0,cjk:614;en:6,0,0,2026-09-01,2026-09-18
+Seq3_Cop/13-26/ReGEN Alibek,50,seedance_2_5:48;seedream_v5_pro:2,video:48;image:2,1777,5554,9931,14199,16384,9750,2,0.04,en:50,0,0,2026-09-16,2026-09-17
+Seq3_Cop/13-26/SH_,14,seedance_2_5:14,video:14,16384,16384,16384,16384,16384,16384,14,1.0,en:14,0,0,2026-09-16,2026-09-16
+Seq3_Cop/18-23,40,seedance_2_5:40,video:40,16294,16384,16384,16384,16384,16375,36,0.9,en:40,0,0,2026-09-03,2026-09-03
+Seq3_Cop/regen,17,seedance_2_5:17,video:17,13025,16384,16384,16384,16384,15956,13,0.765,en:17,0,0,2026-09-16,2026-09-16
+Seq4_Ninja,60,seedance_2_5:60,video:60,15574,15586,16384,16384,16384,16062,36,0.6,en:60,0,0,2026-09-03,2026-09-03
+Seq4_Ninja/1-18 [1cd7bc09],523,seedance_2_5:521;seedream_v5_pro:2,video:521;image:2,48,8537,10486,13624,14959,10872,0,0.0,en:521;ru:2,0,0,2026-08-29,2026-09-16
+Seq4_Ninja/1-18 [5827ddb3],47,seedance_2_5:47,video:47,16384,16384,16384,16384,16384,16384,47,1.0,en:47,0,0,2026-09-16,2026-09-16
+Seq4_Ninja/19-25,1301,seedance_2_5:1301,video:1301,6405,10857,12717,14027,16362,12610,0,0.0,en:1301,0,0,2026-08-29,2026-09-18
+Seq4_Ninja/26-33,457,seedance_2_5:406;seedream_v5_pro:48;gpt_image_2:3,video:406;image:51,1086,1737,2003,2235,4684,2141,0,0.0,cjk:394;en:63,0,0,2026-08-31,2026-09-01
+Seq4_Ninja/34-50,877,seedance_2_5:872;seedream_v5_pro:4;cinematic_video_editor:1,video:873;image:4,73,10617,14121,16384,16384,13292,328,0.374,en:876;ru:1,0,0,2026-08-31,2026-09-17
+Seq4_Ninja/45-55,111,seedance_2_5:111,video:111,2775,3475,4342,5581,8056,4587,0,0.0,en:75;cjk:36,0,0,2026-08-29,2026-09-03
+Seq4_Ninja/regen,239,seedance_2_5:239,video:239,575,1143,1859,2278,16384,2590,6,0.025,cjk:212;en:27,0,0,2026-09-15,2026-09-17
+Seq4_Ninja/regen 2,85,seedance_2_5:73;seedream_v5_pro:12,video:73;image:12,2318,3028,7489,9298,13344,6719,0,0.0,en:64;cjk:21,0,0,2026-09-04,2026-09-04
+Seq5_Home/Aeroport/1-2 [4a107cdd],76,seedance_2_5:50;seedream_v5_pro:26,video:50;image:26,217,2545,3867,5075,5603,3805,0,0.0,en:72;ru:4,0,0,2026-08-29,2026-08-29
+Seq5_Home/Aeroport/1-2 [4e58072d],22,seedance_2_5:22,video:22,9422,9422,9422,11517,11517,10374,0,0.0,en:22,0,0,2026-09-01,2026-09-01
+Seq5_Home/Aeroport/3-8,189,seedance_2_5:171;seedream_v5_pro:10;gpt_image_2:6;minimax_h3:2,video:173;image:16,14,1370,2187,5455,14589,4187,0,0.0,en:161;ru:28,0,0,2026-08-29,2026-09-01
+Seq5_Home/Aeroport/9-13 [84934c85],45,seedance_2_5:45,video:45,11025,11025,12987,15408,15408,13140,0,0.0,en:45,0,0,2026-09-01,2026-09-01
+Seq5_Home/Aeroport/9-13 [b1f7eb70],24,seedance_2_5:24,video:24,3697,3912,3985,3990,6984,4680,0,0.0,en:24,0,0,2026-08-29,2026-08-29

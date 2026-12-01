@@ -1,0 +1,332 @@
+{
+ "match_ref_100pct": {
+  "unique": 573,
+  "by_seq": [
+   [
+    "Seq4_Ninja",
+    176
+   ],
+   [
+    "Seq3_Cop",
+    148
+   ],
+   [
+    "Seq1_Aeroport",
+    95
+   ],
+   [
+    "Seq2_TaxiDriver",
+    80
+   ],
+   [
+    "Seq5_Home",
+    31
+   ],
+   [
+    "AD",
+    25
+   ],
+   [
+    "root",
+    18
+   ]
+  ],
+  "example_ids": [
+   "baa17802",
+   "418f0a81",
+   "aac18c52"
+  ]
+ },
+ "zero_dialogue": {
+  "unique": 223,
+  "by_seq": [
+   [
+    "Seq3_Cop",
+    108
+   ],
+   [
+    "Seq1_Aeroport",
+    33
+   ],
+   [
+    "Seq2_TaxiDriver",
+    22
+   ],
+   [
+    "AD",
+    17
+   ],
+   [
+    "Seq5_Home",
+    16
+   ],
+   [
+    "Seq4_Ninja",
+    15
+   ],
+   [
+    "root",
+    12
+   ]
+  ],
+  "example_ids": [
+   "baa17802",
+   "418f0a81",
+   "aac18c52"
+  ]
+ },
+ "animated_on_twos": {
+  "unique": 282,
+  "by_seq": [
+   [
+    "Seq3_Cop",
+    143
+   ],
+   [
+    "Seq4_Ninja",
+    105
+   ],
+   [
+    "Seq1_Aeroport",
+    20
+   ],
+   [
+    "Seq5_Home",
+    11
+   ],
+   [
+    "root",
+    3
+   ]
+  ],
+  "example_ids": [
+   "a7d8ecce",
+   "455ca63d",
+   "bfeeda85"
+  ]
+ },
+ "real_weight": {
+  "unique": 130,
+  "by_seq": [
+   [
+    "Seq2_TaxiDriver",
+    35
+   ],
+   [
+    "Seq1_Aeroport",
+    33
+   ],
+   [
+    "Seq4_Ninja",
+    24
+   ],
+   [
+    "Seq3_Cop",
+    12
+   ],
+   [
+    "Seq5_Home",
+    11
+   ],
+   [
+    "AD",
+    11
+   ],
+   [
+    "root",
+    4
+   ]
+  ],
+  "example_ids": [
+   "5cb11d06",
+   "1ffc7758",
+   "4dbeed04"
+  ]
+ },
+ "single_light_source": {
+  "unique": 192,
+  "by_seq": [
+   [
+    "Seq3_Cop",
+    76
+   ],
+   [
+    "Seq2_TaxiDriver",
+    70
+   ],
+   [
+    "AD",
+    28
+   ],
+   [
+    "root",
+    7
+   ],
+   [
+    "Seq1_Aeroport",
+    6
+   ],
+   [
+    "Seq4_Ninja",
+    5
+   ]
+  ],
+  "example_ids": [
+   "baa17802",
+   "418f0a81",
+   "aac18c52"
+  ]
+ },
+ "lens_lock": {
+  "unique": 227,
+  "by_seq": [
+   [
+    "Seq4_Ninja",
+    147
+   ],
+   [
+    "Seq3_Cop",
+    41
+   ],
+   [
+    "Seq1_Aeroport",
+    20
+   ],
+   [
+    "Seq5_Home",
+    11
+   ],
+   [
+    "AD",
+    8
+   ]
+  ],
+  "example_ids": [
+   "50922fcb",
+   "fdbbd77f",
+   "a819c98c"
+  ]
+ },
+ "screen_coords_pct": {
+  "unique": 87,
+  "by_seq": [
+   [
+    "Seq4_Ninja",
+    46
+   ],
+   [
+    "Seq2_TaxiDriver",
+    28
+   ],
+   [
+    "Seq3_Cop",
+    5
+   ],
+   [
+    "AD",
+    4
+   ],
+   [
+    "root",
+    2
+   ],
+   [
+    "Seq1_Aeroport",
+    2
+   ]
+  ],
+  "example_ids": [
+   "baa17802",
+   "418f0a81",
+   "aac18c52"
+  ]
+ },
+ "first_frame_in_motion": {
+  "unique": 7,
+  "by_seq": [
+   [
+    "Seq3_Cop",
+    5
+   ],
+   [
+    "Seq1_Aeroport",
+    1
+   ],
+   [
+    "Seq4_Ninja",
+    1
+   ]
+  ],
+  "example_ids": [
+   "bfeeda85",
+   "b80ff291",
+   "d0028763"
+  ]
+ },
+ "hard_lock_header": {
+  "unique": 28,
+  "by_seq": [
+   [
+    "Seq4_Ninja",
+    28
+   ]
+  ],
+  "example_ids": [
+   "9ae9df5c",
+   "362a92ba",
+   "714e1d7a"
+  ]
+ },
+ "rule_first_header": {
+  "unique": 40,
+  "by_seq": [
+   [
+    "Seq4_Ninja",
+    33
+   ],
+   [
+    "Seq1_Aeroport",
+    5
+   ],
+   [
+    "Seq3_Cop",
+    2
+   ]
+  ],
+  "example_ids": [
+   "7558265a",
+   "6eb6d74b",
+   "69622740"
+  ]
+ },
+ "russian_dialogue_line": {
+  "unique": 49,
+  "by_seq": [
+   [
+    "Seq4_Ninja",
+    29
+   ],
+   [
+    "Seq1_Aeroport",
+    8
+   ],
+   [
+    "Seq5_Home",
+    7
+   ],
+   [
+    "AD",
+    4
+   ],
+   [
+    "Seq3_Cop",
+    1
+   ]
+  ],
+  "example_ids": [
+   "72f1d64f",
+   "5bb0c0a5",
+   "8e5bb47f"
+  ]
+ }
+}

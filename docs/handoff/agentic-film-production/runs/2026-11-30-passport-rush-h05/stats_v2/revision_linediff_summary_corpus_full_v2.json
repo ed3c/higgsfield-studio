@@ -1,0 +1,98 @@
+{
+ "AD": {
+  "edges": 327,
+  "hunks_med": 1,
+  "hunks_le2": 228,
+  "lines_touched_p25": 8,
+  "lines_touched_med": 18,
+  "lines_touched_p75": 33,
+  "touched_le4": 58,
+  "touched_le4_share": 0.177,
+  "changed_char_share_med": 0.994,
+  "changed_char_le10pct": 8
+ },
+ "Seq1_Aeroport": {
+  "edges": 162,
+  "hunks_med": 3,
+  "hunks_le2": 67,
+  "lines_touched_p25": 12,
+  "lines_touched_med": 19,
+  "lines_touched_p75": 26,
+  "touched_le4": 10,
+  "touched_le4_share": 0.062,
+  "changed_char_share_med": 0.984,
+  "changed_char_le10pct": 4
+ },
+ "Seq2_TaxiDriver": {
+  "edges": 133,
+  "hunks_med": 6,
+  "hunks_le2": 36,
+  "lines_touched_p25": 11,
+  "lines_touched_med": 26,
+  "lines_touched_p75": 47,
+  "touched_le4": 6,
+  "touched_le4_share": 0.045,
+  "changed_char_share_med": 0.674,
+  "changed_char_le10pct": 6
+ },
+ "Seq3_Cop": {
+  "edges": 213,
+  "hunks_med": 8,
+  "hunks_le2": 32,
+  "lines_touched_p25": 11,
+  "lines_touched_med": 19,
+  "lines_touched_p75": 26,
+  "touched_le4": 19,
+  "touched_le4_share": 0.089,
+  "changed_char_share_med": 0.882,
+  "changed_char_le10pct": 2
+ },
+ "Seq4_Ninja": {
+  "edges": 274,
+  "hunks_med": 6,
+  "hunks_le2": 75,
+  "lines_touched_p25": 13,
+  "lines_touched_med": 22,
+  "lines_touched_p75": 40,
+  "touched_le4": 15,
+  "touched_le4_share": 0.055,
+  "changed_char_share_med": 0.832,
+  "changed_char_le10pct": 14
+ },
+ "Seq5_Home": {
+  "edges": 61,
+  "hunks_med": 1,
+  "hunks_le2": 49,
+  "lines_touched_p25": 7,
+  "lines_touched_med": 16,
+  "lines_touched_p75": 29,
+  "touched_le4": 11,
+  "touched_le4_share": 0.18,
+  "changed_char_share_med": 1.0,
+  "changed_char_le10pct": 2
+ },
+ "root": {
+  "edges": 20,
+  "hunks_med": 10,
+  "hunks_le2": 6,
+  "lines_touched_p25": 16,
+  "lines_touched_med": 21,
+  "lines_touched_p75": 30,
+  "touched_le4": 1,
+  "touched_le4_share": 0.05,
+  "changed_char_share_med": 0.965,
+  "changed_char_le10pct": 1
+ },
+ "ALL": {
+  "edges": 1190,
+  "hunks_med": 4,
+  "hunks_le2": 493,
+  "lines_touched_p25": 11,
+  "lines_touched_med": 20,
+  "lines_touched_p75": 33,
+  "touched_le4": 120,
+  "touched_le4_share": 0.101,
+  "changed_char_share_med": 0.946,
+  "changed_char_le10pct": 37
+ }
+}

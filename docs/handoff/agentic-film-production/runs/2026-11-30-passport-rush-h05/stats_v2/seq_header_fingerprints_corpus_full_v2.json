@@ -1,0 +1,240 @@
+{
+ "Seq2_TaxiDriver": [
+  [
+   "(no headers)",
+   13
+  ],
+  [
+   "全片单一光源 > 手绘逐帧动画质感",
+   11
+  ],
+  [
+   "第一帧 > 全片单一光源 > 空气可见 > 玻璃像玻璃 > 地面反光 > 镜头专属",
+   8
+  ],
+  [
+   "STYLE > FIRST FRAME > BEAT n > CAMERA > PHYSICS AND ACTION > STYLE BUDGET",
+   7
+  ],
+  [
+   "GENRE / TONE > CINEMATIC LIGHTING BASE > VEHICLE STATE > SHOT n",
+   5
+  ],
+  [
+   "BEAT n > THE SUN IS NEVER SEEN IN FRAME",
+   4
+  ],
+  [
+   "SEG 2",
+   4
+  ],
+  [
+   "车厢完全密闭 > 全片单一光源 > 手绘逐帧动画质感",
+   4
+  ]
+ ],
+ "AD": [
+  [
+   "(no headers)",
+   196
+  ],
+  [
+   "BALLOON EVIDENCE ON EACH BODY PART > TETHER LINES AND RIGGING > POSE > CHARACTER DESIGN > SCENE",
+   4
+  ],
+  [
+   "SEGMENT n > ANIMATION PRINCIPLES",
+   4
+  ],
+  [
+   "SEGMENT n > BEAT n > FINAL HOLD > ANIMATION PRINCIPLES",
+   4
+  ],
+  [
+   "主光 > 层级 > 第一帧即定稿静帧 > 呼吸式手持",
+   4
+  ],
+  [
+   "TOTAL DURATION > ACTIVE REFERENCES > STYLE & MEDIUM LOCK > CAMERA & RIG > LIGHTING (GOLDEN HOUR ARC) > SECONDARY ANIMATION & PROPS",
+   4
+  ],
+  [
+   "CABIN LOCK (NEVER CHANGES) > INERTIA LOCK (LAW OF THE SHOT) > COUNT LOCK > SPEED LOCK > CAMERA LOCK > EMOTION LOCK",
+   4
+  ],
+  [
+   "首帧",
+   3
+  ]
+ ],
+ "root": [
+  [
+   "(no headers)",
+   7
+  ],
+  [
+   "LIGHTING",
+   3
+  ],
+  [
+   "SCENE 1 > SCENE 2",
+   2
+  ],
+  [
+   "RUNNING PERFORMANCE > SCENE 1 > SCENE 2",
+   2
+  ],
+  [
+   "车厢完全密闭 > 全片单一光源 > 手绘逐帧动画质感",
+   1
+  ],
+  [
+   "全片单一光源 > 绝不允许原木击中车身",
+   1
+  ],
+  [
+   "全片单一光源 > 绝不出现第二次换挡",
+   1
+  ],
+  [
+   "全片单一光源 > 绝不出现第二次换挡 > 她的头发绝无独立运动",
+   1
+  ]
+ ],
+ "Seq1_Aeroport": [
+  [
+   "(no headers)",
+   42
+  ],
+  [
+   "FORMAT > REFERENCES > VOICES > S1 > S2 > S3",
+   18
+  ],
+  [
+   "COMPOSITION",
+   5
+  ],
+  [
+   "FORMAT > REFERENCES > S1 > S2 > S3 > S4",
+   4
+  ],
+  [
+   "单镜头 > BEAT n > 女孩 > 柜台工作人员 > 每一帧只有一处最亮点 > 每一帧只有一处最深黑",
+   4
+  ],
+  [
+   "HEROINE VOICE > BROTHER VOICE",
+   4
+  ],
+  [
+   "AGENT VOICE > S1 > S2 > S3 > S4 > S5",
+   4
+  ],
+  [
+   "SHOT n > LOCATION MAP > CAMERA > FIRST FRAME > ACTION TIMING > OPTICS",
+   3
+  ]
+ ],
+ "Seq3_Cop": [
+  [
+   "(no headers)",
+   21
+  ],
+  [
+   "BEAT n > LIGHTING (LOCKED CHAT BASE",
+   14
+  ],
+  [
+   "两名警察的铁律区分 > 正午日光",
+   11
+  ],
+  [
+   "两人的辨识 > 正午日光",
+   10
+  ],
+  [
+   "铁律 > 机位 > 镜头一",
+   9
+  ],
+  [
+   "LIGHTING (LOCKED CHAT BASE",
+   6
+  ],
+  [
+   "出租车 > 本镜头重音",
+   6
+  ],
+  [
+   "座椅铁律 > 挤压拉伸 > 车头盖有钣金的弹性",
+   6
+  ]
+ ],
+ "Seq4_Ninja": [
+  [
+   "(no headers)",
+   48
+  ],
+  [
+   "ANIMATION RULE FIRST > SHOT n",
+   27
+  ],
+  [
+   "SHOT n > ORIENTATION > BRIDE SWORD LOCK (HARD LOCK) > ANGER LOCK (HARD LOCK) > FIRST FRAME > ACTION TIMING",
+   15
+  ],
+  [
+   "SEGMENT n > BEAT n",
+   14
+  ],
+  [
+   "BEAT n",
+   13
+  ],
+  [
+   "SHOT n",
+   11
+  ],
+  [
+   "CAST LOCK (HARD LOCK) > SHOT n > LOCATION MAP > CAMERA > FIRST FRAME > ACTION TIMING",
+   9
+  ],
+  [
+   "SHOT n > CAMERA > FIRST FRAME > ACTION TIMING > OPTICS > AUDIO",
+   7
+  ]
+ ],
+ "Seq5_Home": [
+  [
+   "(no headers)",
+   24
+  ],
+  [
+   "FORMAT > REFERENCES > CAMERA > ACTION > AUDIO > LOCKS",
+   11
+  ],
+  [
+   "SEGMENT n > BEAT n",
+   6
+  ],
+  [
+   "COMPOSITION",
+   5
+  ],
+  [
+   "FORMAT > CAMERA > ACTION > AUDIO > LOCKS",
+   3
+  ],
+  [
+   "S1 > S2 > S3 > S4 > S5 > S6",
+   2
+  ],
+  [
+   "FORMAT > REFERENCE > CAMERA > ACTION > AUDIO > LOCKS",
+   2
+  ],
+  [
+   "FORMAT > REFERENCES > S1 > S2 > S3 > PHYSICS / ACTING",
+   2
+  ]
+ ]
+}

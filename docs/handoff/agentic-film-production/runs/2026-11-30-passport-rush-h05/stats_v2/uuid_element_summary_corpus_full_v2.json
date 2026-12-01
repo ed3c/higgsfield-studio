@@ -1,0 +1,83 @@
+{
+ "distinct_uuids": 33,
+ "resolved": 17,
+ "unresolved": 16,
+ "resolution_rate": 0.515,
+ "placement_refs": 4937,
+ "placement_refs_resolved": 4179,
+ "unique_text_refs": 871,
+ "unique_text_refs_resolved": 778,
+ "map_v1_distinct": 26,
+ "map_v1_resolved": 12,
+ "new_vs_map_v1": [
+  "b5a73482",
+  "043d6dc6",
+  "29ef57c2",
+  "1c4351f7",
+  "2d78f346",
+  "87f2e619",
+  "9629f556"
+ ],
+ "elements_total": 17,
+ "elements_referenced_by_uuid": 17,
+ "elements_never_referenced": [],
+ "slot_usage_top": [
+  [
+   "image_1",
+   770
+  ],
+  [
+   "image_2",
+   689
+  ],
+  [
+   "image_3",
+   576
+  ],
+  [
+   "video_1",
+   540
+  ],
+  [
+   "image_4",
+   498
+  ],
+  [
+   "image_5",
+   409
+  ],
+  [
+   "image_6",
+   261
+  ],
+  [
+   "image_7",
+   177
+  ],
+  [
+   "video_2",
+   140
+  ],
+  [
+   "image_8",
+   97
+  ],
+  [
+   "image_9",
+   47
+  ],
+  [
+   "image_10",
+   34
+  ],
+  [
+   "image_11",
+   10
+  ],
+  [
+   "image_12",
+   4
+  ]
+ ],
+ "unique_texts": 1245
+}

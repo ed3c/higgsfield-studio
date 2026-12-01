@@ -1,0 +1,19 @@
+{
+ "n": 14361,
+ "unique_texts": 1245,
+ "boilerplate_lines_ge5": 14979,
+ "cross_leaf_lines": 591,
+ "share_median_by_top": {
+  "Seq2_TaxiDriver": 0.0,
+  "Art_direction/Assets/1_Characters": 0.0,
+  "(project root)": 0.0,
+  "Art_direction/Assets/2_Locations": 0.0,
+  "Seq1_Aeroport": 0.0,
+  "Seq3_Cop": 0.0,
+  "Seq4_Ninja": 0.0,
+  "Seq5_Home": 0.0,
+  "Art_direction/Assets/3_Props": 0.0,
+  "Art_direction/Assets/4_Vid_Slop_Check": 0.035
+ },
+ "leaves_exact_dup_gt50pct": 78
+}

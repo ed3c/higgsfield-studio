@@ -1,0 +1,165 @@
+{
+ "report": "H05_PROMPT_METHODOLOGY_full_v2.md",
+ "generated_at_taipei": "2026-11-30 (UTC+8)",
+ "status": {
+  "overall": "PARTIAL",
+  "inventory_coverage": "PASS (14358/14358 sources; Phase B v2 ok=true n_issues=0)",
+  "full_text": "BLOCKED for 1138 sources / 1140 placements / 104 unique texts (server cap 16384; 50 retries all same)",
+  "uuid_resolution": "PARTIAL 17/33 distinct (51.5%); 4179/4937 placement refs (84.6%); 778/871 unique-text refs (89.3%)",
+  "final_cut_selection": "NOT_RUN"
+ },
+ "corpus": {
+  "placements": 14361,
+  "sources": 14358,
+  "unique_texts": 1245,
+  "folder_x_text": 1270,
+  "leaves_folder_ids": 80,
+  "paths": 75,
+  "seq_video_unique": 828
+ },
+ "verdicts_vs_v1": [
+  {
+   "id": 1,
+   "claim": "13-section canonical skeleton",
+   "verdict": "REVISE",
+   "numbers": {
+    "canon_ge10_unique": 250,
+    "canon_13": 72,
+    "seq_video_ge10_bounds": [
+     0.276,
+     0.356
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "claim": "<<<UUID>>> are Elements",
+   "verdict": "CONFIRM+EXTEND",
+   "numbers": {
+    "distinct": 33,
+    "resolved": 17,
+    "elements_referenced": "17/17"
+   }
+  },
+  {
+   "id": 3,
+   "claim": "official @handles almost unused",
+   "verdict": "CONFIRM (but Elements used via UUID tokens)",
+   "numbers": {
+    "@girl_unique": 7,
+    "@suburb_unique": 1
+   }
+  },
+  {
+   "id": 4,
+   "claim": "constraints written positively, no negative section",
+   "verdict": "REVISE",
+   "numbers": {
+    "negative_section_seq": "10/828",
+    "constraint_blocks": 221,
+    "neg_sentence_share_in_blocks": 0.365,
+    "fully_positive_blocks": 10
+   }
+  },
+  {
+   "id": 5,
+   "claim": "modular reuse (fixed modules + shot content)",
+   "verdict": "REVISE (downgrade)",
+   "numbers": {
+    "module_sentences": 542,
+    "share_median": 0.0,
+    "share_p75": 0.019,
+    "texts_ge50pct": 29
+   }
+  },
+  {
+   "id": 6,
+   "claim": "4-stage serial pipeline",
+   "verdict": "REVISE (overlapping)",
+   "numbers": {
+    "median_dates": {
+     "S3_motion_test": "08-21",
+     "S1_element_design": "08-27",
+     "S4_seq_video": "09-01",
+     "S5_regen": "09-16"
+    }
+   }
+  },
+  {
+   "id": 7,
+   "claim": "revisions are 1-4 line patches (quick_ratio 0.887)",
+   "verdict": "REFUTE (method error)",
+   "numbers": {
+    "revision_pairs": 484,
+    "new_drafts": 706,
+    "sents_touched_med": 11,
+    "le4_share": 0.227,
+    "changed_char_share_med": 0.316,
+    "len_delta_med": 121
+   }
+  },
+  {
+   "id": 8,
+   "claim": "repeats in multiples of 4 (batch=4)",
+   "verdict": "CONFIRM (strong)",
+   "numbers": {
+    "same_second_clusters_size4": 2841,
+    "jobs_in_size4_clusters_share": 0.791,
+    "max_cluster": 4,
+    "repeat_counts_mult4": "751/1270"
+   }
+  },
+  {
+   "id": 9,
+   "claim": "16k cap caused by multi-shot + long references",
+   "verdict": "CONFIRM",
+   "numbers": {
+    "trunc_unique": 104,
+    "SHOT_n_share": 0.13,
+    "refs_share": 0.199
+   }
+  },
+  {
+   "id": 10,
+   "claim": "Chinese template only late August",
+   "verdict": "REFUTE",
+   "numbers": {
+    "seq3_zh_unique_0901_0910": "88/161",
+    "seq3_zh_placements": "618/899"
+   }
+  },
+  {
+   "id": 11,
+   "claim": "Seq3 longest/most truncated",
+   "verdict": "REFUTE (sample bias)",
+   "numbers": {
+    "seq3_len_med": 3170,
+    "seq4_len_med": 11311,
+    "seq4_trunc_plc": 417
+   }
+  },
+  {
+   "id": 12,
+   "claim": "first frame always already-in-motion still",
+   "verdict": "REVISE",
+   "numbers": {
+    "first_frame_en": 435,
+    "first_frame_zh": 134,
+    "already_in_motion": 7,
+    "mid_action": 102
+   }
+  }
+ ],
+ "new_findings": {
+  "pct_reference_weight_unique": 115,
+  "previs_video_ref_unique": 295,
+  "match_ref_100pct_unique": 573,
+  "hard_lock_headers_seq4": 28,
+  "rule_first_headers": 40,
+  "element_v2_only_seq3": true,
+  "seq4_seq5_uuid_tokens": 0,
+  "studio_style_names_unique": 68,
+  "elements_first_use_within_60min": "15/17"
+ },
+ "truncation_sensitivity": "stats_v2/truncation_sensitivity_corpus_full_v2.json"
+}

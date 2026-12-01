@@ -1,0 +1,96 @@
+{
+ "n": 14361,
+ "models": [
+  [
+   "seedance_2_5",
+   9595
+  ],
+  [
+   "text2image_soul_v2",
+   3590
+  ],
+  [
+   "seedream_v5_pro",
+   1035
+  ],
+  [
+   "seedance_2_0",
+   52
+  ],
+  [
+   "nano_banana_pro",
+   20
+  ],
+  [
+   "gpt_image_2",
+   20
+  ],
+  [
+   "nano_banana_flash",
+   20
+  ],
+  [
+   "minimax_h3",
+   12
+  ],
+  [
+   "gpt_image_2_5",
+   8
+  ],
+  [
+   "wan3_0",
+   3
+  ],
+  [
+   "minimax_h3_max",
+   2
+  ],
+  [
+   null,
+   1
+  ],
+  [
+   "cinematic_video_relight",
+   1
+  ],
+  [
+   "cinematic_studio_image_3d",
+   1
+  ],
+  [
+   "cinematic_video_editor",
+   1
+  ]
+ ],
+ "kinds": [
+  [
+   "video",
+   9666
+  ],
+  [
+   "image",
+   4695
+  ]
+ ],
+ "langs": [
+  [
+   "en",
+   10801
+  ],
+  [
+   "cjk",
+   3215
+  ],
+  [
+   "ru",
+   342
+  ],
+  [
+   "none",
+   3
+  ]
+ ],
+ "trunc": 1140,
+ "fav": 0,
+ "liked": 0
+}

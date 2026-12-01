@@ -1,0 +1,12 @@
+top,n_unique,any_token,image_N,video_N,uuid,uuid_resolved,uuid_unresolved,at_handle,role_decl,scope_clause,sole_source,max_image_slot_ge5
+(project root),18,18,4,18,14,14,10,3,0,0,10,0
+Art_direction/Assets/1_Characters,57,11,11,0,0,0,0,0,2,0,0,0
+Art_direction/Assets/2_Locations,37,11,11,0,0,0,0,0,0,0,1,0
+Art_direction/Assets/3_Props,142,14,14,0,0,0,0,0,2,0,0,0
+Art_direction/Assets/4_Vid_Slop_Check,116,92,92,33,0,0,0,3,0,24,53,50
+Seq1_Aeroport,171,139,126,79,13,13,10,3,10,30,0,47
+Seq2_TaxiDriver,140,134,98,81,36,33,14,3,0,32,29,53
+Seq3_Cop,217,210,113,93,116,116,0,66,16,40,0,81
+Seq4_Ninja,281,271,269,211,0,0,0,15,66,114,0,181
+Seq5_Home,66,53,51,29,0,0,0,1,0,5,0,20
+ALL,1245,953,789,544,179,176,34,94,96,245,93,432

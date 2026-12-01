@@ -1,0 +1,11 @@
+group,n,models,kinds,len_min,len_p25,len_med,len_p75,len_max,len_mean,trunc_n,trunc_share,langs,fav,liked,date_min,date_max
+(project root),174,seedance_2_5:172;cinematic_studio_image_3d:1;text2image_soul_v2:1,video:172;image:2,0,3679,4102,6936,9870,5566,0,0.0,en:138;cjk:35;none:1,0,0,2026-08-20,2026-09-16
+Art_direction/Assets/1_Characters,966,text2image_soul_v2:668;seedream_v5_pro:128;seedance_2_5:120;seedance_2_0:28;nano_banana_flash:20;None:1;nano_banana_pro:1,image:818;video:148,0,1276,2475,3584,5134,2414,0,0.0,en:856;ru:109;none:1,0,0,2026-08-20,2026-09-02
+Art_direction/Assets/2_Locations,840,text2image_soul_v2:627;seedream_v5_pro:205;gpt_image_2_5:8,image:840,863,1390,2165,2380,14318,2528,0,0.0,en:840,0,0,2026-08-20,2026-09-16
+Art_direction/Assets/3_Props,2681,text2image_soul_v2:2294;seedream_v5_pro:357;seedance_2_5:24;gpt_image_2:6,image:2657;video:24,21,1935,2633,2852,5305,2370,0,0.0,en:2500;ru:181,0,0,2026-08-20,2026-09-22
+Art_direction/Assets/4_Vid_Slop_Check,1368,seedance_2_5:1243;seedream_v5_pro:92;seedance_2_0:24;minimax_h3:7;gpt_image_2:2,video:1274;image:94,963,2244,3068,4511,16384,4550,40,0.029,cjk:807;en:561,0,0,2026-08-20,2026-09-15
+Seq1_Aeroport,1250,seedance_2_5:1098;seedream_v5_pro:141;wan3_0:3;minimax_h3:3;gpt_image_2:2;minimax_h3_max:2;nano_banana_pro:1,video:1106;image:144,16,2900,5498,14748,16384,7893,244,0.195,en:967;cjk:276;ru:7,0,0,2026-08-26,2026-09-24
+Seq2_TaxiDriver,2127,seedance_2_5:2099;nano_banana_pro:18;seedream_v5_pro:8;cinematic_video_relight:1;gpt_image_2:1,video:2100;image:27,0,3455,8621,13877,16384,8791,334,0.157,en:1300;cjk:816;ru:10;none:1,0,0,2026-08-21,2026-09-18
+Seq3_Cop,899,seedance_2_5:897;seedream_v5_pro:2,video:897;image:2,1124,2402,3170,11484,16384,6142,105,0.117,cjk:618;en:281,0,0,2026-08-31,2026-09-18
+Seq4_Ninja,3700,seedance_2_5:3630;seedream_v5_pro:66;gpt_image_2:3;cinematic_video_editor:1,video:3631;image:69,48,7171,11311,14120,16384,10314,417,0.113,en:3034;cjk:663;ru:3,0,0,2026-08-29,2026-09-18
+Seq5_Home,356,seedance_2_5:312;seedream_v5_pro:36;gpt_image_2:6;minimax_h3:2,video:314;image:42,14,2041,4010,8470,15408,5653,0,0.0,en:324;ru:32,0,0,2026-08-29,2026-09-01

@@ -1,0 +1,135 @@
+{
+ "lang_by_seq_period": {
+  "AD|2026-08-11-20": {
+   "n": 21,
+   "zh": 1
+  },
+  "AD|2026-08-21-31": {
+   "n": 81,
+   "zh": 32
+  },
+  "AD|2026-09-01-10": {
+   "n": 6,
+   "zh": 0
+  },
+  "AD|2026-09-11-20": {
+   "n": 1,
+   "zh": 0
+  },
+  "Seq1_Aeroport|2026-08-21-31": {
+   "n": 58,
+   "zh": 2
+  },
+  "Seq1_Aeroport|2026-09-01-10": {
+   "n": 59,
+   "zh": 11
+  },
+  "Seq1_Aeroport|2026-09-11-20": {
+   "n": 24,
+   "zh": 0
+  },
+  "Seq1_Aeroport|2026-09-21-31": {
+   "n": 4,
+   "zh": 0
+  },
+  "Seq2_TaxiDriver|2026-08-21-31": {
+   "n": 128,
+   "zh": 48
+  },
+  "Seq2_TaxiDriver|2026-09-11-20": {
+   "n": 8,
+   "zh": 1
+  },
+  "Seq3_Cop|2026-08-21-31": {
+   "n": 4,
+   "zh": 0
+  },
+  "Seq3_Cop|2026-09-01-10": {
+   "n": 161,
+   "zh": 88
+  },
+  "Seq3_Cop|2026-09-11-20": {
+   "n": 50,
+   "zh": 4
+  },
+  "Seq4_Ninja|2026-08-21-31": {
+   "n": 67,
+   "zh": 14
+  },
+  "Seq4_Ninja|2026-09-01-10": {
+   "n": 153,
+   "zh": 16
+  },
+  "Seq4_Ninja|2026-09-11-20": {
+   "n": 51,
+   "zh": 10
+  },
+  "Seq5_Home|2026-08-21-31": {
+   "n": 52,
+   "zh": 0
+  },
+  "Seq5_Home|2026-09-01-10": {
+   "n": 6,
+   "zh": 0
+  },
+  "root|2026-08-11-20": {
+   "n": 7,
+   "zh": 0
+  },
+  "root|2026-08-21-31": {
+   "n": 7,
+   "zh": 4
+  },
+  "root|2026-09-11-20": {
+   "n": 4,
+   "zh": 0
+  }
+ },
+ "constraint_variants_by_period": {
+  "2026-08-11-20": {
+   "POSITIVE LOCKS": 13,
+   "POSITIVE CONSTRAINTS": 0,
+   "LOCKS (bare header)": 1,
+   "HARD LOCK": 0,
+   "铁律": 0,
+   "绝不": 1,
+   "n": 28
+  },
+  "2026-08-21-31": {
+   "POSITIVE LOCKS": 61,
+   "POSITIVE CONSTRAINTS": 23,
+   "LOCKS (bare header)": 68,
+   "HARD LOCK": 12,
+   "铁律": 9,
+   "绝不": 105,
+   "n": 397
+  },
+  "2026-09-01-10": {
+   "POSITIVE LOCKS": 0,
+   "POSITIVE CONSTRAINTS": 91,
+   "LOCKS (bare header)": 17,
+   "HARD LOCK": 74,
+   "铁律": 104,
+   "绝不": 144,
+   "n": 385
+  },
+  "2026-09-11-20": {
+   "POSITIVE LOCKS": 8,
+   "POSITIVE CONSTRAINTS": 26,
+   "LOCKS (bare header)": 0,
+   "HARD LOCK": 7,
+   "铁律": 0,
+   "绝不": 6,
+   "n": 138
+  },
+  "2026-09-21-31": {
+   "POSITIVE LOCKS": 3,
+   "POSITIVE CONSTRAINTS": 0,
+   "LOCKS (bare header)": 0,
+   "HARD LOCK": 0,
+   "铁律": 0,
+   "绝不": 0,
+   "n": 4
+  }
+ }
+}
