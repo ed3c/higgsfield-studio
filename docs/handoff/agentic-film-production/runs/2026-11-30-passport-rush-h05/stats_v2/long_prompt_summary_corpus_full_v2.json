@@ -1,0 +1,275 @@
+{
+ "trunc_16384": [
+  [
+   "_PREAMBLE",
+   0.135,
+   68
+  ],
+  [
+   "SHOT n",
+   0.13,
+   44
+  ],
+  [
+   "ACTIVE REFERENCES",
+   0.102,
+   45
+  ],
+  [
+   "GLOBAL ACTIVE REFERENCES",
+   0.097,
+   20
+  ],
+  [
+   "HARD CUT",
+   0.061,
+   53
+  ],
+  [
+   "SCENE CONTEXT",
+   0.054,
+   54
+  ],
+  [
+   "REFERENCE MAP",
+   0.038,
+   6
+  ],
+  [
+   "ACTION TIMING",
+   0.03,
+   20
+  ],
+  [
+   "PHYSICS",
+   0.026,
+   34
+  ],
+  [
+   "CAMERA",
+   0.026,
+   34
+  ],
+  [
+   "OPTICS",
+   0.013,
+   45
+  ],
+  [
+   "LOCATION MAP",
+   0.013,
+   23
+  ],
+  [
+   "FORMAT MODE",
+   0.013,
+   30
+  ],
+  [
+   "ACTION",
+   0.011,
+   8
+  ],
+  [
+   "TIRE HARD",
+   0.011,
+   6
+  ]
+ ],
+ "long_12k_complete": [
+  [
+   "ACTIVE REFERENCES",
+   0.1,
+   72
+  ],
+  [
+   "HARD CUT",
+   0.069,
+   56
+  ],
+  [
+   "SCENE CONTEXT",
+   0.066,
+   84
+  ],
+  [
+   "_PREAMBLE",
+   0.06,
+   45
+  ],
+  [
+   "SHOT n",
+   0.059,
+   20
+  ],
+  [
+   "REFERENCE MAP",
+   0.056,
+   18
+  ],
+  [
+   "GLOBAL ACTIVE REFERENCES",
+   0.041,
+   12
+  ],
+  [
+   "PHYSICS",
+   0.033,
+   80
+  ],
+  [
+   "POSITIVE CONSTRAINTS",
+   0.032,
+   41
+  ],
+  [
+   "CAMERA",
+   0.031,
+   68
+  ],
+  [
+   "ACTION TIMING",
+   0.029,
+   35
+  ],
+  [
+   "FIRST FRAME AND SPATIAL BLOCKING",
+   0.026,
+   57
+  ],
+  [
+   "AUDIO",
+   0.024,
+   93
+  ],
+  [
+   "POSITIVE LOCKS",
+   0.023,
+   34
+  ],
+  [
+   "OPTICS",
+   0.023,
+   85
+  ]
+ ],
+ "mid_4k_12k": [
+  [
+   "_PREAMBLE",
+   0.117,
+   134
+  ],
+  [
+   "ACTIVE REFERENCES",
+   0.078,
+   163
+  ],
+  [
+   "GLOBAL ACTIVE REFERENCES",
+   0.048,
+   19
+  ],
+  [
+   "SCENE CONTEXT",
+   0.045,
+   151
+  ],
+  [
+   "REFERENCE MAP",
+   0.045,
+   31
+  ],
+  [
+   "HARD CUT",
+   0.036,
+   70
+  ],
+  [
+   "CAMERA",
+   0.035,
+   138
+  ],
+  [
+   "PHYSICS",
+   0.033,
+   166
+  ],
+  [
+   "LIGHTING",
+   0.031,
+   171
+  ],
+  [
+   "ACTION TIMING",
+   0.029,
+   67
+  ],
+  [
+   "AUDIO",
+   0.026,
+   187
+  ],
+  [
+   "POSITIVE CONSTRAINTS",
+   0.025,
+   74
+  ],
+  [
+   "FIRST FRAME AND SPATIAL BLOCKING",
+   0.024,
+   104
+  ],
+  [
+   "STYLE",
+   0.022,
+   114
+  ],
+  [
+   "FORMAT MODE",
+   0.022,
+   126
+  ]
+ ],
+ "trunc_last_visible_section": [
+  [
+   "SHOT n",
+   14
+  ],
+  [
+   "HARD CUT",
+   13
+  ],
+  [
+   "POSITIVE LOCKS",
+   9
+  ],
+  [
+   "POSITIVE CONSTRAINTS",
+   9
+  ],
+  [
+   "AUDIO",
+   5
+  ],
+  [
+   "POSITIVE CONSTRAINTS (LOCKS)",
+   5
+  ],
+  [
+   "REFERENCE MAP",
+   4
+  ],
+  [
+   "LIGHTING",
+   3
+  ],
+  [
+   "ACTION TIMING",
+   3
+  ],
+  [
+   "PHYSICS",
+   2
+  ]
+ ]
+}

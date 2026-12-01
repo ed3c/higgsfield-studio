@@ -1,0 +1,8 @@
+stage,placements,unique_texts,jobs_per_text,len_med_unique,canon_med_unique,canon_ge10_unique,zh_unique,ru_unique,token_unique,truncated_plc,models,date_first,date_last,date_p10,date_p50
+S0_root_tests,174,18,9.7,4077,11,10,4,0,18,0,seedance_2_5:172; cinematic_studio_image_3d:1; text2image_soul_v2:1,2026-08-20,2026-09-16,2026-08-20,2026-08-22
+S1_element_design_image,4008,193,20.8,2423,0,0,0,3,17,0,text2image_soul_v2:3573; seedream_v5_pro:401; nano_banana_flash:20; gpt_image_2_5:8,2026-08-20,2026-09-22,2026-08-20,2026-08-27
+S1b_image_edit,307,35,8.8,75,0,0,0,32,11,0,seedream_v5_pro:289; text2image_soul_v2:16; None:1; nano_banana_pro:1,2026-08-20,2026-08-31,2026-08-20,2026-08-27
+S3_motion_test,1540,124,12.4,3708,0,12,34,1,100,40,seedance_2_5:1387; seedream_v5_pro:92; seedance_2_0:52; minimax_h3:7,2026-08-20,2026-09-15,2026-08-20,2026-08-21
+S4_sequence_shot_video,7618,733,10.4,6387,4,194,179,62,687,1065,seedance_2_5:7606; minimax_h3:5; wan3_0:3; minimax_h3_max:2,2026-08-21,2026-09-24,2026-08-22,2026-09-01
+S4i_shot_keyframe_image,270,45,6.0,2878,2,0,0,3,27,0,seedream_v5_pro:239; nano_banana_pro:19; gpt_image_2:12,2026-08-22,2026-09-02,2026-08-22,2026-08-29
+S5_regen_fix,444,97,4.6,6762,7,34,15,0,93,35,seedance_2_5:430; seedream_v5_pro:14,2026-09-04,2026-09-17,2026-09-04,2026-09-16

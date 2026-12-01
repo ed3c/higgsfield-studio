@@ -1,0 +1,106 @@
+{
+ "AUDIO": {
+  "complete_n": 726,
+  "complete_has": 607,
+  "complete_rate": 0.836,
+  "trunc_n": 99,
+  "trunc_visible_has": 69,
+  "all_lower_bound": 0.819,
+  "all_upper_bound": 0.856
+ },
+ "STYLE": {
+  "complete_n": 726,
+  "complete_has": 480,
+  "complete_rate": 0.661,
+  "trunc_n": 99,
+  "trunc_visible_has": 39,
+  "all_lower_bound": 0.629,
+  "all_upper_bound": 0.702
+ },
+ "POSITIVE_CONSTRAINTS": {
+  "complete_n": 726,
+  "complete_has": 161,
+  "complete_rate": 0.222,
+  "trunc_n": 99,
+  "trunc_visible_has": 21,
+  "all_lower_bound": 0.221,
+  "all_upper_bound": 0.315
+ },
+ "LIGHTING": {
+  "complete_n": 726,
+  "complete_has": 540,
+  "complete_rate": 0.744,
+  "trunc_n": 99,
+  "trunc_visible_has": 57,
+  "all_lower_bound": 0.724,
+  "all_upper_bound": 0.775
+ },
+ "PHYSICS": {
+  "complete_n": 726,
+  "complete_has": 576,
+  "complete_rate": 0.793,
+  "trunc_n": 99,
+  "trunc_visible_has": 72,
+  "all_lower_bound": 0.785,
+  "all_upper_bound": 0.818
+ },
+ "canon_ge10": {
+  "complete_n": 726,
+  "complete_has": 195,
+  "complete_rate": 0.269,
+  "trunc_n": 99,
+  "trunc_visible_has": 33,
+  "all_lower_bound": 0.276,
+  "all_upper_bound": 0.356
+ },
+ "negative_section": {
+  "complete_n": 726,
+  "complete_has": 8,
+  "complete_rate": 0.011,
+  "trunc_n": 99,
+  "trunc_visible_has": 0,
+  "all_lower_bound": 0.01,
+  "all_upper_bound": 0.13
+ },
+ "_note": "lower bound = truncated tail assumed absent; upper bound = truncated tail assumed present",
+ "trunc_unique_by_seq": [
+  [
+   "Seq4_Ninja",
+   46
+  ],
+  [
+   "Seq3_Cop",
+   20
+  ],
+  [
+   "Seq1_Aeroport",
+   17
+  ],
+  [
+   "Seq2_TaxiDriver",
+   16
+  ]
+ ],
+ "trunc_placements_by_seq": [
+  [
+   "Seq4_Ninja",
+   417
+  ],
+  [
+   "Seq2_TaxiDriver",
+   334
+  ],
+  [
+   "Seq1_Aeroport",
+   244
+  ],
+  [
+   "Seq3_Cop",
+   105
+  ],
+  [
+   "AD",
+   40
+  ]
+ ]
+}

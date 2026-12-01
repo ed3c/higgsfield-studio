@@ -1,0 +1,81 @@
+leaf,n,unique_text,exact_dup_share,jacc_med,near_dup_pairs_ge0_8,pairs,note
+(project root),174,21,0.879,0.0,2,190,jaccard over unique texts in leaf
+Art_direction/Assets/1_Characters/Brother,37,4,0.892,0.079,0,1,jaccard over unique texts in leaf
+Art_direction/Assets/1_Characters/Cat,100,5,0.95,0.035,0,3,jaccard over unique texts in leaf
+Art_direction/Assets/1_Characters/Crawd,88,2,0.977,0.065,0,1,jaccard over unique texts in leaf
+Art_direction/Assets/1_Characters/Girl,145,9,0.938,0.0,1,36,jaccard over unique texts in leaf
+Art_direction/Assets/1_Characters/Girl_test,21,3,0.857,0.0,0,1,jaccard over unique texts in leaf
+Art_direction/Assets/1_Characters/Ninjas,252,16,0.937,0.0,0,120,jaccard over unique texts in leaf
+Art_direction/Assets/1_Characters/Ninjas_test,50,2,0.96,0.0,0,1,jaccard over unique texts in leaf
+Art_direction/Assets/1_Characters/Police,48,4,0.917,0.0,1,6,jaccard over unique texts in leaf
+Art_direction/Assets/1_Characters/Priest,116,5,0.957,0.0,0,10,jaccard over unique texts in leaf
+Art_direction/Assets/1_Characters/Taxi Driver,25,3,0.88,0.0,0,3,jaccard over unique texts in leaf
+Art_direction/Assets/1_Characters/Wife_and_husband,48,3,0.938,0.483,0,3,jaccard over unique texts in leaf
+Art_direction/Assets/1_Characters/Сheck_in_agents,36,2,0.944,0.355,0,1,jaccard over unique texts in leaf
+Art_direction/Assets/2_Locations,237,11,0.954,0.0,0,55,jaccard over unique texts in leaf
+Art_direction/Assets/2_Locations/Registration,120,5,0.958,0.003,0,10,jaccard over unique texts in leaf
+Art_direction/Assets/2_Locations/Road_1,51,4,0.922,0.0,0,6,jaccard over unique texts in leaf
+Art_direction/Assets/2_Locations/Road_2,212,9,0.958,0.0,0,36,jaccard over unique texts in leaf
+Art_direction/Assets/2_Locations/Sky,56,2,0.964,0.004,0,1,jaccard over unique texts in leaf
+Art_direction/Assets/2_Locations/airport,116,3,0.974,0.0,0,3,jaccard over unique texts in leaf
+Art_direction/Assets/2_Locations/taxi,48,6,0.875,0.105,1,15,jaccard over unique texts in leaf
+Art_direction/Assets/3_Props/Flowers,36,3,0.917,0.0,0,3,jaccard over unique texts in leaf
+Art_direction/Assets/3_Props/atom_boo,12,1,0.917,,0,0,jaccard over unique texts in leaf
+Art_direction/Assets/3_Props/atom_boom_2,121,2,0.983,0.558,0,1,jaccard over unique texts in leaf
+Art_direction/Assets/3_Props/generation,860,55,0.936,0.0,1,1431,jaccard over unique texts in leaf
+Art_direction/Assets/3_Props/giant_balloon,774,18,0.977,0.005,1,153,jaccard over unique texts in leaf
+Art_direction/Assets/3_Props/taxi,149,14,0.906,0.0,0,78,jaccard over unique texts in leaf
+Art_direction/Assets/3_Props/taxi_inside,100,14,0.86,0.038,0,91,jaccard over unique texts in leaf
+Art_direction/Assets/3_Props/taxi_shakh,328,14,0.957,0.0,0,91,jaccard over unique texts in leaf
+Art_direction/Assets/3_Props/title,137,13,0.905,0.263,0,78,jaccard over unique texts in leaf
+Art_direction/Assets/3_Props/track,48,5,0.896,0.0,0,10,jaccard over unique texts in leaf
+Art_direction/Assets/3_Props/track_2,116,6,0.948,0.028,0,15,jaccard over unique texts in leaf
+Art_direction/Assets/4_Vid_Slop_Check,244,18,0.926,0.0,4,153,jaccard over unique texts in leaf
+Art_direction/Assets/4_Vid_Slop_Check/1,350,68,0.806,0.0,25,2278,jaccard over unique texts in leaf
+Art_direction/Assets/4_Vid_Slop_Check/2,68,8,0.882,0.06,1,28,jaccard over unique texts in leaf
+Art_direction/Assets/4_Vid_Slop_Check/3,108,8,0.926,0.055,1,28,jaccard over unique texts in leaf
+Art_direction/Assets/4_Vid_Slop_Check/4,598,17,0.972,0.002,1,136,jaccard over unique texts in leaf
+Seq1_Aeroport,2,2,0.0,0.0,0,1,jaccard over unique texts in leaf
+Seq1_Aeroport/1,107,6,0.944,0.153,0,15,jaccard over unique texts in leaf
+Seq1_Aeroport/1-13 [593fd6d1],89,14,0.843,0.01,0,91,jaccard over unique texts in leaf
+Seq1_Aeroport/1-13 [70248422],240,18,0.925,0.0,2,153,jaccard over unique texts in leaf
+Seq1_Aeroport/1-13 [fc3cba6d],414,91,0.78,0.0,16,3916,jaccard over unique texts in leaf
+Seq1_Aeroport/1-13/REGEN,39,10,0.744,0.001,4,45,jaccard over unique texts in leaf
+Seq1_Aeroport/1-14,184,13,0.929,0.021,0,78,jaccard over unique texts in leaf
+Seq1_Aeroport/14-25,92,7,0.924,0.33,1,21,jaccard over unique texts in leaf
+"Seq1_Aeroport/18,20,25",83,10,0.88,0.0,0,45,jaccard over unique texts in leaf
+Seq2_TaxiDriver,4,1,0.75,,0,0,jaccard over unique texts in leaf
+Seq2_TaxiDriver/sc1,197,11,0.944,0.0,0,55,jaccard over unique texts in leaf
+Seq2_TaxiDriver/sc10-11,88,6,0.932,0.43,1,15,jaccard over unique texts in leaf
+Seq2_TaxiDriver/sc14 - sc15,112,6,0.946,0.253,0,15,jaccard over unique texts in leaf
+Seq2_TaxiDriver/sc16,124,7,0.944,0.393,2,21,jaccard over unique texts in leaf
+Seq2_TaxiDriver/sc17,319,35,0.89,0.012,2,528,jaccard over unique texts in leaf
+Seq2_TaxiDriver/sc18,278,16,0.942,0.189,5,120,jaccard over unique texts in leaf
+Seq2_TaxiDriver/sc2,153,17,0.889,0.015,5,136,jaccard over unique texts in leaf
+Seq2_TaxiDriver/sc3,150,14,0.907,0.069,1,91,jaccard over unique texts in leaf
+Seq2_TaxiDriver/sc5,236,10,0.958,0.0,0,45,jaccard over unique texts in leaf
+Seq2_TaxiDriver/sc6,32,3,0.906,0.172,1,3,jaccard over unique texts in leaf
+Seq2_TaxiDriver/sc7 - sc9,354,15,0.958,0.004,1,105,jaccard over unique texts in leaf
+Seq2_TaxiDriver/sc8,80,5,0.938,0.599,0,10,jaccard over unique texts in leaf
+Seq3_Cop,4,1,0.75,,0,0,jaccard over unique texts in leaf
+Seq3_Cop/1-13,75,26,0.653,0.04,5,325,jaccard over unique texts in leaf
+Seq3_Cop/11-25,79,7,0.911,0.023,0,21,jaccard over unique texts in leaf
+Seq3_Cop/13-26,620,137,0.779,0.0,26,9316,jaccard over unique texts in leaf
+Seq3_Cop/13-26/ReGEN Alibek,50,34,0.32,0.0,4,561,jaccard over unique texts in leaf
+Seq3_Cop/13-26/SH_,14,2,0.857,0.394,0,1,jaccard over unique texts in leaf
+Seq3_Cop/18-23,40,7,0.825,0.345,0,21,jaccard over unique texts in leaf
+Seq3_Cop/regen,17,7,0.588,0.466,1,21,jaccard over unique texts in leaf
+Seq4_Ninja,60,5,0.917,0.68,2,10,jaccard over unique texts in leaf
+Seq4_Ninja/1-18 [1cd7bc09],523,37,0.929,0.002,2,666,jaccard over unique texts in leaf
+Seq4_Ninja/1-18 [5827ddb3],47,1,0.979,,0,0,jaccard over unique texts in leaf
+Seq4_Ninja/19-25,1301,51,0.961,0.016,7,1275,jaccard over unique texts in leaf
+Seq4_Ninja/26-33,457,32,0.93,0.0,0,496,jaccard over unique texts in leaf
+Seq4_Ninja/34-50,877,100,0.886,0.007,29,4950,jaccard over unique texts in leaf
+Seq4_Ninja/45-55,111,11,0.901,0.011,1,55,jaccard over unique texts in leaf
+Seq4_Ninja/regen,239,20,0.916,0.0,0,190,jaccard over unique texts in leaf
+Seq4_Ninja/regen 2,85,26,0.694,0.0,5,325,jaccard over unique texts in leaf
+Seq5_Home/Aeroport/1-2 [4a107cdd],76,13,0.829,0.0,1,78,jaccard over unique texts in leaf
+Seq5_Home/Aeroport/1-2 [4e58072d],22,2,0.909,0.438,0,1,jaccard over unique texts in leaf
+Seq5_Home/Aeroport/3-8,189,42,0.778,0.0,13,780,jaccard over unique texts in leaf
+Seq5_Home/Aeroport/9-13 [84934c85],45,3,0.933,0.218,0,3,jaccard over unique texts in leaf
+Seq5_Home/Aeroport/9-13 [b1f7eb70],24,6,0.75,0.009,0,15,jaccard over unique texts in leaf

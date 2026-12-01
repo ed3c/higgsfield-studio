@@ -1,0 +1,11 @@
+{
+  "name": "higgsfield-prompt-methodology",
+  "description": "Write, batch, and revise Higgsfield video/image prompts: Elements, precise reference declarations, per-sequence lock templates, 16k length budget, batch-of-4 resubmission, patch-vs-redraft revision, and overlapping design/test/shot/regen tracks. Use before drafting or fixing any Higgsfield generation prompt.",
+  "version": "v1-draft",
+  "language": "zh-Hant (English terms and prompt keywords kept)",
+  "body_file": "SKILL_BODY_v1.md",
+  "evidence_doc": "../PROMPT_METHODOLOGY_PLAYBOOK_v1.md (private; not part of the skill)",
+  "status": "DRAFT — derived from H05 full v2 (PARTIAL: 1,138 truncated texts, 16 unresolved UUIDs, final-cut selection NOT_RUN)",
+  "contains_private_ids": false,
+  "created_taipei": "2026-11-30 22:55 (UTC+8)"
+}

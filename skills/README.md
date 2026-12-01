@@ -12,6 +12,7 @@
 | [draft-to-final-upscale](draft-to-final-upscale/SKILL.md) | 任何支柱的草稿、定稿、放大與記帳 | 依該支片的桶，重試走重試預備 |
 | [social-creator-intelligence](social-creator-intelligence/SKILL.md) | 使用 ScrapeCreators 研究 @tupacabra / 創作者爆款、留言與作品線索 | 外部資料 API，須先核價 |
 | [image-reverse-benchmark](image-reverse-benchmark/SKILL.md) | 使用相同參考劇照比較圖片逆向 Skills，免費圖片不存在就 NOT_RUN | 只允許已驗證 0-credit 的免費生成 |
+| [higgsfield-prompt-methodology](higgsfield-prompt-methodology/SKILL.md) | 寫或改 Higgsfield prompt（Elements、參照宣告、序列鐵律、16k 預算、分批重抽與改版）；證據狀態 PARTIAL | 寫 prompt 本身不扣點；真正送出生成前仍要先跑預算檢查 |
 
 送出任何生成之前先跑 `python3 budget/track.py`。任一桶或當月合計達到分配額的 80% 就停用貴模型。
 

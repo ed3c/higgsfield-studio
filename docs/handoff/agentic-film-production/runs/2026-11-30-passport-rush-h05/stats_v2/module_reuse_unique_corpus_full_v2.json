@@ -1,0 +1,36 @@
+{
+ "unique_texts": 1245,
+ "module_sentences": 542,
+ "cross_seq_modules": 264,
+ "share_med": 0.0,
+ "share_p75": 0.019,
+ "texts_with_any_module": 471,
+ "texts_share_ge50": 29,
+ "share_med_by_seq": {
+  "Seq2_TaxiDriver": 0.0,
+  "AD": 0.0,
+  "root": 0.0,
+  "Seq1_Aeroport": 0.009,
+  "Seq3_Cop": 0.0,
+  "Seq4_Ninja": 0.003,
+  "Seq5_Home": 0.0
+ },
+ "texts_ge50_by_seq": {
+  "Seq2_TaxiDriver": 1,
+  "AD": 4,
+  "root": 3,
+  "Seq1_Aeroport": 6,
+  "Seq3_Cop": 9,
+  "Seq4_Ninja": 6,
+  "Seq5_Home": 0
+ },
+ "n_by_seq": {
+  "Seq2_TaxiDriver": 140,
+  "AD": 352,
+  "root": 18,
+  "Seq1_Aeroport": 171,
+  "Seq3_Cop": 217,
+  "Seq4_Ninja": 281,
+  "Seq5_Home": 66
+ }
+}

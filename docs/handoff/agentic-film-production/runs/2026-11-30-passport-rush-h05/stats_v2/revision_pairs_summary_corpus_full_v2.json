@@ -1,0 +1,442 @@
+{
+ "unique_texts_in_folders": 1270,
+ "revision_pairs_J_ge_0_5": 484,
+ "non_first_texts": 1190,
+ "new_drafts_J_lt_0_5": 706,
+ "AD": {
+  "pairs": 88,
+  "jaccard_med": 0.69,
+  "hunks_med": 2,
+  "hunks_le2": 44,
+  "sents_touched_p25": 3,
+  "sents_touched_med": 5,
+  "sents_touched_p75": 9,
+  "touched_le4": 39,
+  "touched_le4_share": 0.443,
+  "changed_char_share_med": 0.329,
+  "changed_le20pct": 24,
+  "len_delta_med": 52,
+  "grew": 55,
+  "shrank": 23,
+  "gap_min_med": 7.2,
+  "gap_le30": 74,
+  "changed_category_share": [
+   [
+    "action_blocking",
+    0.75
+   ],
+   [
+    "lighting",
+    0.72
+   ],
+   [
+    "negation_lock",
+    0.62
+   ],
+   [
+    "camera_optics",
+    0.57
+   ],
+   [
+    "references",
+    0.43
+   ],
+   [
+    "style",
+    0.25
+   ],
+   [
+    "physics",
+    0.19
+   ],
+   [
+    "timing",
+    0.18
+   ],
+   [
+    "audio",
+    0.07
+   ]
+  ]
+ },
+ "Seq1_Aeroport": {
+  "pairs": 56,
+  "jaccard_med": 0.705,
+  "hunks_med": 6,
+  "hunks_le2": 8,
+  "sents_touched_p25": 6,
+  "sents_touched_med": 11,
+  "sents_touched_p75": 27,
+  "touched_le4": 10,
+  "touched_le4_share": 0.179,
+  "changed_char_share_med": 0.33,
+  "changed_le20pct": 14,
+  "len_delta_med": 98,
+  "grew": 33,
+  "shrank": 11,
+  "gap_min_med": 13.3,
+  "gap_le30": 46,
+  "changed_category_share": [
+   [
+    "action_blocking",
+    0.91
+   ],
+   [
+    "references",
+    0.84
+   ],
+   [
+    "lighting",
+    0.82
+   ],
+   [
+    "camera_optics",
+    0.75
+   ],
+   [
+    "negation_lock",
+    0.75
+   ],
+   [
+    "timing",
+    0.68
+   ],
+   [
+    "style",
+    0.52
+   ],
+   [
+    "audio",
+    0.43
+   ],
+   [
+    "physics",
+    0.39
+   ]
+  ]
+ },
+ "Seq2_TaxiDriver": {
+  "pairs": 83,
+  "jaccard_med": 0.71,
+  "hunks_med": 7,
+  "hunks_le2": 7,
+  "sents_touched_p25": 8,
+  "sents_touched_med": 13,
+  "sents_touched_p75": 31,
+  "touched_le4": 7,
+  "touched_le4_share": 0.084,
+  "changed_char_share_med": 0.349,
+  "changed_le20pct": 20,
+  "len_delta_med": 320,
+  "grew": 68,
+  "shrank": 8,
+  "gap_min_med": 16.1,
+  "gap_le30": 62,
+  "changed_category_share": [
+   [
+    "action_blocking",
+    0.94
+   ],
+   [
+    "negation_lock",
+    0.94
+   ],
+   [
+    "lighting",
+    0.92
+   ],
+   [
+    "camera_optics",
+    0.9
+   ],
+   [
+    "references",
+    0.87
+   ],
+   [
+    "timing",
+    0.75
+   ],
+   [
+    "style",
+    0.61
+   ],
+   [
+    "physics",
+    0.49
+   ],
+   [
+    "audio",
+    0.3
+   ]
+  ]
+ },
+ "Seq3_Cop": {
+  "pairs": 90,
+  "jaccard_med": 0.786,
+  "hunks_med": 5,
+  "hunks_le2": 9,
+  "sents_touched_p25": 5,
+  "sents_touched_med": 6,
+  "sents_touched_p75": 19,
+  "touched_le4": 22,
+  "touched_le4_share": 0.244,
+  "changed_char_share_med": 0.327,
+  "changed_le20pct": 27,
+  "len_delta_med": 30,
+  "grew": 64,
+  "shrank": 15,
+  "gap_min_med": 18.4,
+  "gap_le30": 61,
+  "changed_category_share": [
+   [
+    "negation_lock",
+    0.93
+   ],
+   [
+    "action_blocking",
+    0.93
+   ],
+   [
+    "references",
+    0.92
+   ],
+   [
+    "camera_optics",
+    0.9
+   ],
+   [
+    "timing",
+    0.88
+   ],
+   [
+    "lighting",
+    0.8
+   ],
+   [
+    "style",
+    0.52
+   ],
+   [
+    "audio",
+    0.43
+   ],
+   [
+    "physics",
+    0.41
+   ]
+  ]
+ },
+ "Seq4_Ninja": {
+  "pairs": 142,
+  "jaccard_med": 0.749,
+  "hunks_med": 8,
+  "hunks_le2": 19,
+  "sents_touched_p25": 11,
+  "sents_touched_med": 20,
+  "sents_touched_p75": 27,
+  "touched_le4": 16,
+  "touched_le4_share": 0.113,
+  "changed_char_share_med": 0.292,
+  "changed_le20pct": 39,
+  "len_delta_med": 216,
+  "grew": 86,
+  "shrank": 21,
+  "gap_min_med": 18.0,
+  "gap_le30": 106,
+  "changed_category_share": [
+   [
+    "negation_lock",
+    0.94
+   ],
+   [
+    "action_blocking",
+    0.87
+   ],
+   [
+    "references",
+    0.85
+   ],
+   [
+    "camera_optics",
+    0.82
+   ],
+   [
+    "timing",
+    0.8
+   ],
+   [
+    "lighting",
+    0.75
+   ],
+   [
+    "physics",
+    0.57
+   ],
+   [
+    "audio",
+    0.48
+   ],
+   [
+    "style",
+    0.37
+   ]
+  ]
+ },
+ "Seq5_Home": {
+  "pairs": 21,
+  "jaccard_med": 0.906,
+  "hunks_med": 1,
+  "hunks_le2": 15,
+  "sents_touched_p25": 1,
+  "sents_touched_med": 3,
+  "sents_touched_p75": 5,
+  "touched_le4": 15,
+  "touched_le4_share": 0.714,
+  "changed_char_share_med": 0.157,
+  "changed_le20pct": 13,
+  "len_delta_med": 0,
+  "grew": 9,
+  "shrank": 9,
+  "gap_min_med": 12.1,
+  "gap_le30": 13,
+  "changed_category_share": [
+   [
+    "references",
+    0.86
+   ],
+   [
+    "negation_lock",
+    0.52
+   ],
+   [
+    "action_blocking",
+    0.33
+   ],
+   [
+    "audio",
+    0.29
+   ],
+   [
+    "camera_optics",
+    0.29
+   ],
+   [
+    "lighting",
+    0.24
+   ],
+   [
+    "timing",
+    0.14
+   ],
+   [
+    "physics",
+    0.1
+   ]
+  ]
+ },
+ "root": {
+  "pairs": 4,
+  "jaccard_med": 0.69,
+  "hunks_med": 3,
+  "hunks_le2": 1,
+  "sents_touched_p25": 1,
+  "sents_touched_med": 13,
+  "sents_touched_p75": 17,
+  "touched_le4": 1,
+  "touched_le4_share": 0.25,
+  "changed_char_share_med": 0.174,
+  "changed_le20pct": 2,
+  "len_delta_med": 79,
+  "grew": 3,
+  "shrank": 1,
+  "gap_min_med": 15.0,
+  "gap_le30": 2,
+  "changed_category_share": [
+   [
+    "action_blocking",
+    1.0
+   ],
+   [
+    "lighting",
+    0.75
+   ],
+   [
+    "negation_lock",
+    0.75
+   ],
+   [
+    "camera_optics",
+    0.75
+   ],
+   [
+    "references",
+    0.5
+   ],
+   [
+    "style",
+    0.5
+   ],
+   [
+    "timing",
+    0.25
+   ]
+  ]
+ },
+ "ALL": {
+  "pairs": 484,
+  "jaccard_med": 0.747,
+  "hunks_med": 5,
+  "hunks_le2": 103,
+  "sents_touched_p25": 5,
+  "sents_touched_med": 11,
+  "sents_touched_p75": 24,
+  "touched_le4": 110,
+  "touched_le4_share": 0.227,
+  "changed_char_share_med": 0.316,
+  "changed_le20pct": 139,
+  "len_delta_med": 121,
+  "grew": 318,
+  "shrank": 88,
+  "gap_min_med": 15.0,
+  "gap_le30": 364,
+  "changed_category_share": [
+   [
+    "action_blocking",
+    0.85
+   ],
+   [
+    "negation_lock",
+    0.84
+   ],
+   [
+    "references",
+    0.79
+   ],
+   [
+    "camera_optics",
+    0.77
+   ],
+   [
+    "lighting",
+    0.77
+   ],
+   [
+    "timing",
+    0.64
+   ],
+   [
+    "style",
+    0.42
+   ],
+   [
+    "physics",
+    0.41
+   ],
+   [
+    "audio",
+    0.35
+   ]
+  ]
+ }
+}

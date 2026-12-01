@@ -1,0 +1,6 @@
+week,unique,video_unique,len_med_video,canon_ge10_video,zh_video,positive_constraints,locks_header,uuid_token,image_token,hard_cut,match_ref_100,truncated
+2026-W34,324,227,4928,34,79,64,1,39,174,47,100,19
+2026-W35,278,129,3912,26,8,17,58,19,91,49,91,2
+2026-W36,478,454,7489,165,129,107,27,97,368,258,307,60
+2026-W38,148,138,8277,24,15,34,0,19,97,57,61,22
+2026-W39,17,4,5498,1,0,3,0,0,4,1,2,0

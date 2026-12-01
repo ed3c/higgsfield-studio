@@ -1,0 +1,63 @@
+{
+ "official_handle_at_usage": {
+  "suburb": 1,
+  "girl": 7
+ },
+ "at_interior_unique": 1,
+ "at_interior_examples": [
+  "baa17802-74e0-46b6-bffc-e01e4431d41c"
+ ],
+ "image_token_unique": 789,
+ "video_token_unique": 544,
+ "uuid_token_unique": 179,
+ "ref_role_only_clause": 245,
+ "ref_role_only_examples": [
+  "bfeeda85-d989-4c25-88a0-152c5fcb5a7a",
+  "fdbbd77f-10b5-4fa4-9cb8-e30d624fe0d7",
+  "f08f7eb8-cb79-41b3-9bbf-f929cc783c0e",
+  "080cc2ce-ccce-4383-9642-cae5dadb0846"
+ ],
+ "single_source_of_truth": 93,
+ "AD_image_n": 241,
+ "AD_white_bg": 76,
+ "AD_on_its_own": 60,
+ "AD_turnaround_sheet": 59,
+ "AD_ru_edit_instructions": 36,
+ "AD_len_median": 2182,
+ "SEQ_video_n": 828,
+ "SEQ_len_median": 6583,
+ "SEQ_first_frame": 573,
+ "SEQ_coord_percent": 80,
+ "SEQ_hard_cut": 386,
+ "SEQ_single_take": 442,
+ "SEQ_watercolor_over_3d": 194,
+ "SEQ_on_twos": 499,
+ "SEQ_12_principles": 406,
+ "SEQ_positive_constraints": 186,
+ "SEQ_negative_section": 10,
+ "SEQ_zh": 196,
+ "SEQ_audio_section": 577,
+ "SEQ_dialogue_quoted": 249,
+ "SEQ_lens_lock": 229,
+ "SEQ_lighting_locked": 151,
+ "VSC_n": 113,
+ "VSC_zh": 33,
+ "VSC_models": [
+  [
+   "seedance_2_5",
+   95
+  ],
+  [
+   "seedream_v5_pro",
+   15
+  ],
+  [
+   "minimax_h3",
+   2
+  ],
+  [
+   "seedance_2_0",
+   1
+  ]
+ ]
+}

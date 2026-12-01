@@ -1,0 +1,15 @@
+feature,n_prompts,(project root) (n=174),Art_direction/Assets/1_Characters (n=966),Art_direction/Assets/2_Locations (n=840),Art_direction/Assets/3_Props (n=2681),Art_direction/Assets/4_Vid_Slop_Check (n=1368),Seq1_Aeroport (n=1250),Seq2_TaxiDriver (n=2127),Seq3_Cop (n=899),Seq4_Ninja (n=3700),Seq5_Home (n=356)
+negative,10509,138,828,420,2304,574,1052,1281,334,3256,322
+dialogue,7902,171,148,0,24,1034,903,1742,809,2850,221
+sfx_audio,7686,137,148,24,24,1144,878,1544,414,3079,294
+caps_heavy,6802,136,220,24,452,334,922,1179,275,2955,305
+aspect_ratio,5553,52,0,104,165,110,906,681,883,2415,237
+timecode,4890,36,0,11,137,271,769,801,822,1901,142
+shot_numbering,2946,1,0,24,0,43,288,225,218,2054,93
+positive_constraints_block,1783,84,148,0,24,223,238,604,171,267,24
+bullets,834,0,0,0,0,157,54,343,167,94,19
+image_ref,387,0,148,0,24,37,10,56,40,68,4
+handle,327,22,0,0,0,10,7,60,73,149,6
+negative_block,101,0,0,0,0,33,24,23,1,1,19
+json_obj,44,0,0,0,0,26,0,16,0,2,0
+md_header,35,0,0,0,0,0,0,35,0,0,0
