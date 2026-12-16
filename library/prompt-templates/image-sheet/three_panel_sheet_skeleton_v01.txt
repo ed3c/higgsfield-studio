@@ -1,0 +1,11 @@
+{TITLE} — 16:9 three-panel sheet, {setting one line}.
+<<<{element id}>>> — {ROLE}: Take ONLY {form/material/light}. EXCLUDE {everything else in its source}. STRENGTH: {strict | loose}.
+IMAGE REGISTER (HARD LOCK): {photographic register, grain, lens}.
+LAYOUT LOCK (HARD LOCK): exactly three equal panels separated by thin black gutters. P1 {wide}, P2 {mid}, P3 {close}.
+PALETTE LOCK (HARD LOCK): {palette}; colour comes from light, never from paint; no neon.
+INSTALLATION LOCK (HARD LOCK): {the installed objects and their placement}.
+SPACE: {room}.
+LIGHT LOCK (HARD LOCK): EXACTLY ONE {light}; {colour temperature}; cone {size}; nothing else emits light.
+DARK TARGET: unlit areas read as near-black; P1/P2 mostly black, P3 {range}.
+NEVER: {banned items}.
+POSITIVE CONSTRAINTS: {restate locks positively}; no text, no watermark.

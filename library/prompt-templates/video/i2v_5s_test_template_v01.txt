@@ -1,0 +1,8 @@
+IMAGE-TO-VIDEO TEST — {shot id}, 5 s, ONE continuous take, real-time, NO slow motion, 16:9.
+<<<image_1>>> — FIRST FRAME: the approved still. 100% matches the reference for composition, light and materials; the first frame is this image.
+CAMERA LOCK: {locked-off | very slow push-in, under 3% over 5 s}; never pans, never re-frames, never cuts.
+LIGHT LOCK: EXACTLY ONE light source, constant intensity and colour for the whole take; no flicker, no added light.
+MOTION (only this changes): {one slow change, e.g. rain falling; the shuttle drifts through once}; EXACTLY ONCE where relevant.
+DARK LOCK: the unlit areas stay near-black in every frame; no noise lift, no exposure drift.
+AUDIO: {ambient only | none}. No music, no voice.
+POSITIVE CONSTRAINTS: one take, one light, one motion; materials stay as in the first frame; no text, no watermark.

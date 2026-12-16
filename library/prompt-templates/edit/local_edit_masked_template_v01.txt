@@ -1,0 +1,10 @@
+LOCAL EDIT — {sheet id} (REGEN, image edit of one existing sheet). Edit ONLY the masked regions of the source; every unmasked pixel stays as in the source.
+<<<image_1>>> — SOURCE: {one-line description}. 100% matches the reference outside the edited regions; take its composition, light and grade.
+MASK: white = may change, black = preserve. Region A = {region}. Region B = {region}.
+
+REGION A — {NAME} (HARD LOCK): {what changes}; target {metric range}. Keep {what must stay legible}.
+REGION B — {NAME} (HARD LOCK): {what changes}; target {metric range}.
+
+PRESERVE (HARD LOCK): same panels and gutters, same camera views, the single light source and its colour, {other items}. No new objects, no text, no watermark.
+
+POSITIVE CONSTRAINTS: only the masked regions change; {targets restated}; no text, no watermark.
