@@ -36,3 +36,9 @@
 | `lint/prompt_hygiene_v01.md` | 非預期工業詞命中、短 i2v prompt 判讀、破曉白色空間 DW1–DW7 |
 | `cost-log/spend_v02.csv` | 衝刺完整支出（240/300）；`spend.csv` 保留不動 |
 | `lessons/sprint_lessons_v01.md` | 成本效率與經驗 |
+
+## 2026-12-24 新增（逆向 → Element 循環 v01）
+| 路徑 | 內容 |
+| --- | --- |
+| `workflows/reverse_element_loop_v01.md` | 逆向 → Element 四步循環：匯入與釐清、去識別化五軸拆解、Element 合成與 0 credits 關卡、實測回饋 → 版本化 diff；含新參考匯入槽位與多視角插入槽位 |
+| `prompt-templates/elements/spatial_threshold_element_v01.md` | 空間光閾與礦物平面 Element：規格、量化關卡、決策規則與已 lint 驗證的純文字單幅 prompt（DRAFT，待審核） |
