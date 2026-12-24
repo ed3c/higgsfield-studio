@@ -26,3 +26,13 @@
 2. 只有通過驗收的格才進 5 s image-to-video 測試。
 3. 每次付費前重新報價；價格不符或模型降級就停。
 4. 同一問題連續 2 輪沒改善：改用局部修改或免費調色，不再整批重抽。
+
+## 2026-12-24 新增（v01，衝刺驗證後）
+| 路徑 | 內容 |
+| --- | --- |
+| `prompt-templates/image-single/single_frame_keyframe_v01.md` | 單張關鍵影格：SINGLE FRAME LOCK、移除多格參照、gpt_image_2_6 參數（不給 batch_size） |
+| `prompt-templates/video/sdmini_720p_locked_off_cookbook_v01.md` | Seedance 2.0 Mini 720p 5 s 固定機位：鎖暗背景霧、鎖陰天漫射光、ROI 量測注意、已知限制 |
+| `masks-and-grades/shadow_only_grade_recipe_v01.md` | 免費局部陰影調色（knee + gamma）參數與使用時機 |
+| `lint/prompt_hygiene_v01.md` | 非預期工業詞命中、短 i2v prompt 判讀、破曉白色空間 DW1–DW7 |
+| `cost-log/spend_v02.csv` | 衝刺完整支出（240/300）；`spend.csv` 保留不動 |
+| `lessons/sprint_lessons_v01.md` | 成本效率與經驗 |

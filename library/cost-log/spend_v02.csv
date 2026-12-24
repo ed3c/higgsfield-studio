@@ -1,0 +1,14 @@
+date,stage,model,settings,count,credits,sprint_cumulative,sprint_remaining,note
+2026-12-16,hero local edits,flux_3_1_image,mask 2k 16:9,4,8,8,292,local edit round 1
+2026-12-16,hero local edits,nano_banana_3,mask 2k 16:9,4,3,11,289,local edit round 1
+2026-12-16,hero local edits,nano_banana_3,mask 2k 16:9,4,3,14,286,front edge round 2
+2026-12,hero i2v r1,wan_3_0 / seedance_2_0_mini / kling_4_0_flash,720p 5s,4,25,39,261,low-cost tier
+2026-12,hero i2v r2,seedance_2_5,720p 5s,3,105,144,156,quality tier 35 each
+2026-12-24,elements r1,gpt_image_2_6,high 2k 16:9 count 4,2,16,160,140,two element sheets
+2026-12-24,night keyframes r1,gpt_image_2_6,high 2k 16:9 count 4,3,24,184,116,single-frame keyframes
+2026-12-24,keyframe i2v r1,seedance_2_0_mini,720p 5s locked-off,3,15,199,101,
+2026-12-24,keyframe i2v r2,seedance_2_0_mini,720p 5s locked-off,3,15,214,86,
+2026-12-24,dawn white-cube keyframes r1,gpt_image_2_6,high 2k 16:9 count 4,1,8,222,78,
+2026-12-24,dawn white-cube keyframes r2,gpt_image_2_6,high 2k 16:9 count 4,1,8,230,70,
+2026-12-24,dawn i2v r1,seedance_2_0_mini,720p 5s locked-off,1,5,235,65,
+2026-12-24,dawn i2v r2,seedance_2_0_mini,720p 5s locked-off,1,5,240,60,
