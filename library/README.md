@@ -48,3 +48,9 @@
 | --- | --- |
 | `workflows/reverse_element_loop_v02.md` | v02 循環方法：v01 → v02 diff、工業化紀律 × 反規模輸出、介入式而非圖解式、9 視角介入式參照表；v01 保留 |
 | `prompt-templates/elements/spatial_threshold_element_v02_matrix_and_slice.md` | 9 視角介入式矩陣，以及視角 2 的 v02 Element 規格、G1–G12 關卡與已 lint 驗證的純文字單幅 prompt（DRAFT，待審核）；v01 保留 |
+
+## 2026-12-24 新增（逆向 → Element 循環 v03）
+| 路徑 | 內容 |
+| --- | --- |
+| `workflows/reverse_element_loop_v03.md` | v03 循環方法：v02 → v03 diff、三層全棧審查（L1 Element／L2 Background／L3 Composite）、G13 關鍵影格明顯變化關卡、前一版實測教訓；v01、v02 保留 |
+| `prompt-templates/elements/spatial_threshold_layered_v03.md` | 視角 2 的 v03 分層規格與 L1／L2／L3 三份已 lint 驗證的純文字單幅 prompt（DRAFT，待審核） |
