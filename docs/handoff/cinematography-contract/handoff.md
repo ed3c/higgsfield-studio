@@ -472,3 +472,42 @@ Earlier obligation ledger CC-H01–H40, CC01–CC12, E01–E32, G1–G8, DC01–
 Ponytail final: existing source/IR/ledger first; only necessary typed constraint/compiler/validation/eval projection for real gap, Test Manager original selection, native owner and one Prompt Delta; no new service/API/scheduler/manager, no duplicate IR, no UI requirement, no blanket full-suite, no skill wrapper. Preserve source and user data, guard/cost/rights/known unknowns and stop conditions. Use one document revision on same branch, not new file, not second parallel handoff. Main should load ONLY necessary original sources/brief for each specific downstream role after GO; do not copy this entire long handoff or historical answers into experiment Context.
 
 Status: Handoff Decision-Complete with HOF-CC-01–06=A; product implementation NOT_AUTHORIZED / NOT_RUN, actual per-claim audit NOT_AUDITED_CLAIMS, native X/ABC/Holdout NOT_RUN, promotion/verified quality NOT_RUN, Parent OPEN. Await new explicit human GO, then comply with original current provider/budget/asset rights/Owner/admission before real-generation or effectful operations. The only currently authorized action is update this existing handoff on handoff/cinematography-contract-20261229 with exact readback. Acceptance of this revision: prior §0–§16 is byte-for-byte unchanged as prefix, exactly six accepted decisions and fixed design allocation appended, one changed file docs/handoff/cinematography-contract/handoff.md, branch new commit parent = prior exact 4a751b12efeb40a831bf14989b9ee94b5104c39c, root handoff.md and main unchanged, blob/full UTF-8 content matches intended file, no PR/merge/worker/product change. Report immutable commit/file URL, parent, blob hash and compare result after actual readback, never prefill self-referential new hash. 
+
+
+---
+
+## 18. Addendum (2026-12-29) — DIR-19 Step 4 Prior Empirical Evidence, Cross-Links & Related Design Pointers
+
+> **Prefix & Status Boundary**：本檔 §0–§17 與 parent commit `0e212d9fae659d5a569c49b6046c8d0972319820` 逐位元組完全一致。本節僅追加跨線實證參考與固定 commit 連結；**不對任何 HOF-CC 實驗或里程碑升格狀態**。HOF-CC 的 18 次 A/B/C 對照實驗與獨立 Holdout 維持 **`NOT_RUN`**。
+
+### 18.1 DIR-19 Step 4 實證結果（作為 HOF-CC A/B/C 實驗設計的前導參考，非替代）
+
+- **實驗區隔**：DIR-19 Step 4 為一組較早期、獨立鎖定的 **9 次散文消融實驗**（3 條件 × 3 重複，Codex CLI 0.180.0，0 credits，與 HOF-CC 的 18 次雙正交實驗及獨立 Holdout 不同）。因此本結果**僅作方法論與探測器設計參考，不可替代 HOF-CC 的 18 次實驗與 Holdout 驗證**。
+- **核心實證**：
+  - 三組盲評中位數：**A（完整散文＋skill）= 95**、**B（精簡領域散文）= 96**、**C（最小根說明，0 skill）= 96**。
+  - A/B（中位數 −1.0，9 項探測回歸）與 B/C（中位數 0.0，5 項探測回歸）皆未達預登記門檻（中位數 ≥ +2.0 且逐項探測零回歸），裁決**保留 C**。
+  - 對話紀錄稽核：22 個受測檔案與 skill 中僅 **3 個路徑**有直接讀取證據（兩個版本化提示詞模板與 `prompt_linter.py`）；舊版 `skills/reverse-art-element-loop/SKILL.md` 為 **0/3**。
+  - **對 HOF-CC 探測器與量測設計的直接啟示**：
+    1. **避免單字比對漏認（false negative）**：DIR-19 中 C 組 L1/L2 齊平探測為 0/3，但樣本實際寫了同義空間描述（例如 `on the same level on all four sides`、`in the same floor plane`），僅因未出現字面 `flush` 而被判錯。HOF-CC 的 CC01–CC12 探測應以型別欄位、可量測影像／媒體指標或語義判定為準，不綁定單一字詞。
+    2. **重複缺漏即時機械化**：DIR-19 發現 9 份 Task 1 全漏寫量化色調目標，遂於 `prompt_linter.py` 新增 `--require-tone-targets` 並將測試擴增至 **44/44 PASS**。
+
+### 18.2 Commit-Pinned Cross-Links
+
+- **Reverse-Art × Prose Audit × Ablation 交接主檔（§0–§13，R01–R26）**：
+  https://github.com/ed3c/higgsfield-studio/blob/231229969d342936afff1931395a9db3af7a913a/docs/handoff/reverse-art-and-ablation/handoff.md
+- **上游前繼契約附錄版（H01–H32 映射表；`origin/main` 未動）**：
+  https://github.com/ed3c/higgsfield-studio/blob/231229969d342936afff1931395a9db3af7a913a/docs/handoff/agentic-film-production/handoff.md
+- **DIR-19 Step 4 精簡與工具提交（`origin/feat/no-prose-ablation-20261224`）**：
+  https://github.com/ed3c/higgsfield-studio/commit/e22b0b609b97ca2e6cc55d220b7bbfae0cbcdb17 （44/44 `pytest` PASS；與本機 `f4a513aae9b50ee78e6a4799e30a548403039b84` 同 tree）
+
+### 18.3 相關設計文件指標（同存於 `feat/handoff-20261224` `2312299`）
+
+- **Field-Route 四案十八項製作稽核**（支撐 CC01 / CC05 / CC06 / CC08 與未來 Blender MCP 實測欄位）：
+  https://github.com/ed3c/higgsfield-studio/blob/231229969d342936afff1931395a9db3af7a913a/docs/handoff/reverse-art-and-ablation/design/field_route_design_v01.md
+  （現況：4 案 × 18 項 = 72 列、0 credits、0 verified handoffs、Blender MCP `NOT_RUN`。）
+- **DIR-18 G13 基線與 v04 六輪單圖實測**（驗證 L1→L2→L3 嚴格分層閘門與高光色偏 G3 瓶頸）：
+  https://github.com/ed3c/higgsfield-studio/blob/231229969d342936afff1931395a9db3af7a913a/docs/handoff/reverse-art-and-ablation/design/dir18_g13_baseline_design_v01.md
+  （現況：L1 100 分 `MEASURED_OK_PENDING_REVIEW`；L2 歷經 5 輪調整後仍因 G3 +4.96 `REJECTED`；L3 `NOT_SUBMITTED`；`runtime_holdout = NOT_RUN`。）
+- **DIR-19 Step 4 公開摘要與 Skill v05**（已將 CC01–CC12 與 HOF-CC-01..06=A 寫入精簡後的方法論 Skill）：
+  - https://github.com/ed3c/higgsfield-studio/blob/231229969d342936afff1931395a9db3af7a913a/docs/handoff/reverse-art-and-ablation/design/step4_ablation_report_summary_v01.md
+  - https://github.com/ed3c/higgsfield-studio/blob/231229969d342936afff1931395a9db3af7a913a/docs/handoff/reverse-art-and-ablation/design/reverse-art-element-loop_SKILL_v05.md
