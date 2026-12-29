@@ -222,3 +222,146 @@ Legal Next：
 ```
 
 End of handoff.
+
+
+---
+
+## 8. Revision 2026-12-29 — Scope, Parent & Thinking Route Locked Decisions
+
+- **Parent commit**：`a159f8e0a1ab30621d3b3628de72b0e426642765`（本檔 §0–§7 逐位元組完整保留為前綴，零刪改、零語意退化）。
+- **分支策略（2026-12-29 Thinking Route 第 1–2 輪與後續授權鎖定）**：
+  1. `origin/main`（`f2e54aed36a509eeb64215569579cf3cf0fb09a7`）維持不動，不開 PR、不合併。
+  2. 本檔（`docs/handoff/reverse-art-and-ablation/handoff.md`）於既有分支 `feat/handoff-20261224` 同路徑修訂，並將全量去識別化之相關設計文件與 Skill v05 副本一併納入同分支 `docs/handoff/reverse-art-and-ablation/design/`。
+  3. 上游契約（`docs/handoff/agentic-film-production/handoff.md`）於本分支同路徑建立「僅追加附錄」副本（完整保留 `main` 原文為逐位元組前綴，追加 §16 H01–H32 後繼映射表），`main` 不動。
+  4. HOF-CC 交接主檔（`docs/handoff/cinematography-contract/handoff.md`）留於其專屬分支 `handoff/cinematography-contract-20261229`（parent `0e212d9fae659d5a569c49b6046c8d0972319820`），保留 §0–§17 逐位元組前綴並追加 §18。
+  5. 公開去識別閘門維持強制 0 FAIL（`prompt_linter.py --profile library --names` ＋ 額外 regex 掃描零命中）；所有私有路徑、Drive ID、Job UUID、原生對話紀錄與媒體定位僅存於私有對照表（不進 Git）。
+
+---
+
+## 9. DIR-19 Step 4 結案裁決、計分卡、洩漏稽核與遠端提交 `e22b0b6`
+
+完整去識別摘要見同分支設計文件：`docs/handoff/reverse-art-and-ablation/design/step4_ablation_report_summary_v01.md`。
+
+### 9.1 結案裁決與三組中位數
+
+- **裁決**：**僅保留 C（最小根說明與可執行驗證工具）**。
+- **三組計分（9 次鎖定 Codex CLI 0.180.0 隔離執行、獨立盲評定稿，45 份產物 X2 保護名稱 0 命中）**：
+  - **A（完整散文＋skill）**：96 / 95 / 95 → 中位數 **95**（全部探測 54/87 = 62.07%）
+  - **B（精簡領域散文）**：95 / 96 / 96 → 中位數 **96**（全部探測 55/87 = 63.22%）
+  - **C（最小根說明，0 skill）**：96 / 97 / 95 → 中位數 **96**（全部探測 54/87 = 62.07%）
+- **預登記規則檢驗（門檻：中位數 ≥ +2.0 且逐項探測零回歸）**：
+  - **A 對 B**：中位數差 **−1.0**，且 A 有 9 項探測回歸 → **捨棄 A**。
+  - **B 對 C**：中位數差 **0.0**，且 B 有 5 項探測回歸 → **捨棄 B**。
+- **定稿雜湊**：定稿分數 SHA-256 `89dcaf14705bc04e35059d8e48a96acc07011433607582f7ed4a91cdca039401`；盲包 SHA-256 `162453ba5a4635c5e31bfb6759282f6fb93f0f7e51707d1c0060300dd60baf5a`。
+
+### 9.2 對話紀錄與洩漏稽核
+
+- 22 個受測檔案與 skill 中，僅 **3 個路徑**具直接讀取證據：
+  1. `library/prompt-templates/elements/spatial_threshold_layered_v03.md`（A 1/3、B 2/3、C 1/3）
+  2. `library/prompt-templates/image-single/single_frame_keyframe_v01.md`（A 1/3、B 1/3、C 1/3）
+  3. `tools/methodology_audit/prompt_linter.py`（A 1/3、B 1/3、C 1/3）
+- `skills/reverse-art-element-loop/SKILL.md` 在三組皆為 **0/3 直接讀取**；所有 `library/**/README.md`、`library/lessons/failure-patterns.md` 與其餘 4 份 `skills/*/SKILL.md` 皆為 **0/3**。
+
+### 9.3 探測器字詞漏認、機械化修補與遠端提交
+
+- **探測器漏認（false negative）**：C 組 L1/L2 齊平探測為 0/3，實因樣本以同義句（`on the same level on all four sides`、`flat and uninterrupted by steps`、`in the same floor plane`）表達而未寫出字面 `flush`。原分數依預登記保留不重算；後續規則確立：**探測與 lint 以語義或可量測目標為準，不綁定單一字詞**。
+- **重複缺漏轉為工具**：9 份 Task 1 皆缺量化 G2–G5 色調目標 → 於 `tools/methodology_audit/prompt_linter.py` 新增 `--require-tone-targets`（重驗凍結語料：9/9 Task 1 全抓出、27/27 Task 2 全通過）。
+- **已推送之 Step 4 提交**：`origin/feat/no-prose-ablation-20261224` = `e22b0b609b97ca2e6cc55d220b7bbfae0cbcdb17`（為 Mac 本機提交 `f4a513aae9b50ee78e6a4799e30a548403039b84` 之同 tree 重簽副本），精簡 16 個散文路徑，`pytest tools/methodology_audit` **44/44 PASS**（原 37 項），0 Higgsfield credits。
+
+---
+
+## 10. 新增設計工作線（2026-12-25 – 2026-12-29）
+
+### 10.1 HOF-CC Cinematography Contract（交叉引用）
+
+- **Commit-pinned 主檔**：https://github.com/ed3c/higgsfield-studio/blob/0e212d9fae659d5a569c49b6046c8d0972319820/docs/handoff/cinematography-contract/handoff.md （其 §18 實證附錄位於同分支 `handoff/cinematography-contract-20261229` 最新提交）。
+- **核心設計**：定義 **CC01–CC12** 十二項攝影與連貫維度（延伸既有 Shot IR / Optical IR / Elements，不另建競爭 IR）、**P0–P8** 分階段路線、已核定決策 **HOF-CC-01..06 = A**（Higgsfield Studio 主責攝影領域；Soodles 主責 Swarm / Eval / Cognitive Evolution / 單一 Prompt Delta），以及獨立的 **18 次 A/B/C 對照實驗＋獨立 Holdout** 規格。
+- **狀態邊界**：DIR-19 Step 4 為較早期的 9 次散文消融實證，可供 HOF-CC 參考但**不可取代** HOF-CC 的 18 次實驗與 Holdout；HOF-CC 實驗維持 `NOT_RUN`。
+
+### 10.2 DIR-18 G13 基線與 v04 六輪單圖實測
+
+完整去識別紀錄見：`docs/handoff/reverse-art-and-ablation/design/dir18_g13_baseline_design_v01.md`。
+
+- **歷史主檔基線（0 cr）**：自私人雲端驗證取回 `Hero Master (Wind Ledger r2c2 lgP1 v01, PNG)`（2688×1520，80 PNG CRC PASS，SHA-256 `ea2b79c1534e457a834e455fd781066dbfba91b1b32328f6e7571ab540f468f1`）。
+- **v04 文本核可與 6 輪授權單圖生成（共 12 cr；帳戶餘額 8,911.5 → 8,899.5）**：
+  - `v04_L1`（2 cr）：機械總分 **100/100**（G1–G5 與 G13 全過）→ `MEASURED_OK_PENDING_REVIEW`。
+  - `v04_L2` 五輪迭代（合計 10 cr）：`r1` 70 分（G2/G3 FAIL）、`r2` 40 分（G2/G3/G13 FAIL）、`alt_camera_light` 55 分（G3/G13 FAIL）、`cross_room_neutral` 40 分（G3/G4/G13 FAIL，`REJECTED`）、`light_neutral_only`（G2 61.05% PASS、G4 +4.46 PASS、G13 PASS，僅 **G3 高光 R−B +4.96 > +3.0 FAIL**，`REJECTED`）。
+  - **L3 全程 `NOT_SUBMITTED`**，Holdout 全程 `NOT_RUN`。
+- **目標續跑契約靜態驗證**：`goal_continuation_verification.json` 5/5 靜態情境（`current-checkpoint`、`scoped-paid-route`、`original-job-unknown`、`separate-branch`、`idle-resume`）PASS；`runtime_holdout = NOT_RUN`。
+
+### 10.3 Field-Route 四案十八項製作稽核
+
+完整去識別設計見：`docs/handoff/reverse-art-and-ablation/design/field_route_design_v01.md`。
+
+- 四個 companion 公開製作參考案（`East Reach`、`Tokyo Night`、`Passport Rush`、`Last Train`，一律標記 `COMPANION_PUBLIC_PRODUCTION_NOT_NATIVE`）對照 8 階段 × 18 項交付物矩陣（共 72 列），嚴格區分 `VERIFIED_ARCHIVE_SCOPE` / `VERIFIED_NATIVE_SAMPLE` / `PUBLISHER_REPORTED` / `PENDING_ORIGINAL_EVIDENCE` / `NOT_VERIFIED` / `NOT_RECORDED` / `NOT_RUN`。
+- 現況：0 credits、0 bytes 已驗證原始媒體、`verified_handoffs = 0`、Blender MCP `NOT_RUN`；`Passport Rush` 驗證 2 份原分鏡 PDF（22 頁與 5 頁）＋追車資料夾 6 筆唯一候選 Job，並修正舊樣本歸屬（實位於 `Seq1_Aeroport/14-25`）。
+
+### 10.4 DIR-20 Handoff Goal Prompt v02
+
+完整去識別版本見：`docs/handoff/reverse-art-and-ablation/design/dir20_handoff_goal_prompt_v02.md`。
+
+- 確立以 Soodles Thinking Router `handoffGoal` 選路、實作期間同步稽核 repo 與 handoff 散文、局部實驗不外推超範圍、以及 `PASS` / `ACCEPTED` / `BLOCKED` / `NOT_RUN` / `INCONCLUSIVE` 嚴格標記契約。
+
+---
+
+## 11. Skill `reverse-art-element-loop` v05 升級摘要
+
+完整去識別副本已納入同分支：`docs/handoff/reverse-art-and-ablation/design/reverse-art-element-loop_SKILL_v05.md`。
+
+- **v04 → v05 核心變動**：
+  1. **寫入 Step 4 實證規則**：明載 9 次盲測消融（A 95 / B 96 / C 96，舊版 skill 0/3 被直接讀取），大舉精簡未通過消融的散文，只保留程式碼無法檢查的 **8 項不可化約判斷**（釐清優先、0-credit 閘門、工業化但反規模、介入式非插圖式、G13 大膽變化判斷、生成後修補決策、誠實標籤、公私分離）。
+  2. **工具優先與探測反漏認規則**：改為直接指向 `prompt_linter.py`（含 `--names` 與 `--require-tone-targets`）、`visual_alignment_scorer.py` 與 CI，並寫入「不得以單一字詞（如 `flush`）做探測」之教訓。
+  3. **納入 Cinematography Contract**：完整收錄 **CC01–CC12** 十二維度表與 **HOF-CC-01..06 = A** 六項鎖定決策。
+  4. **保留 Step 5 消融協議摘要**：引用本檔 §5 原文作為規範來源。
+
+---
+
+## 12. 更新後義務索引（R01–R20 狀態異動與新增 R21–R26；永不重編）
+
+### 12.1 既有義務狀態異動（僅列有異動者，其餘維持 §2）
+
+| ID | 2026-12-29 狀態更新 |
+| --- | --- |
+| R03 | 預算與帳戶餘額更新：DIR-18 v04 經 Owner 逐輪授權生成 6 張單圖（12 credits），帳戶餘額由 8,911.5 更新為 **8,899.5**（DIR-17 剩餘 60 cr 仍未動用）。 |
+| R05 | `reverse-art-element-loop` Skill 已升級至 **v05**，去識別副本提交於本分支 `docs/handoff/reverse-art-and-ablation/design/reverse-art-element-loop_SKILL_v05.md`。 |
+| R10 | DIR-18 已由 Option 3 推進至 v04 文本 `ACCEPTED` 並完成 6 輪授權單圖實測（見 R23）；L1 機械 100 分待人工確認，L2 第 6 輪僅 G3 高光 R−B 超標（+4.96），**L3 維持 `NOT_SUBMITTED`**。 |
+| R12 | Step 4 精簡與 `--require-tone-targets` 已推送至 `origin/feat/no-prose-ablation-20261224`（`e22b0b609b97ca2e6cc55d220b7bbfae0cbcdb17`），`pytest` 擴增為 **44/44 PASS**。 |
+| R16 | DIR-19 Step 3A–3C 與 Step 4 已由 Mac 上 Codex CLI 完成並結案，裁決保留 **C**（見 §9 與 R21）。狀態更新為 **PASS（已結案）**。 |
+
+### 12.2 新增義務（R21–R26）
+
+| ID | 新增義務內容 | 當前狀態 |
+| --- | --- | --- |
+| R21 | DIR-19 Step 4 盲測結案（A 95 / B 96 / C 96，保留 C）、16 路徑精簡、`--require-tone-targets` 與 44/44 `pytest`，推送於 `e22b0b6`。 | PASS |
+| R22 | HOF-CC Cinematography Contract（CC01–CC12、P0–P8、HOF-CC-01..06=A、18 次 A/B/C 實驗＋獨立 Holdout），主檔於 `handoff/cinematography-contract-20261229`。 | NOT_RUN（規格已鎖定） |
+| R23 | DIR-18 G13 歷史主檔基線驗證（0 cr）＋ v04 L1/L2 六輪單圖實測（12 cr）：L1 100 分待審、L2 第 6 輪僅 G3 失敗（+4.96）、L3 未送件。 | L1 MEASURED_OK_PENDING_REVIEW / L2 BLOCKED / L3 NOT_SUBMITTED |
+| R24 | Field-Route 四案（`East Reach`、`Tokyo Night`、`Passport Rush`、`Last Train`）18 項製作稽核矩陣（72 列）與 Blender MCP 預演缺口追蹤。 | IN_PROGRESS（0 verified handoffs；Blender MCP NOT_RUN） |
+| R25 | DIR-20 Goal Prompt v02 與目標續跑契約靜態驗證（5/5 靜態情境 PASS；`runtime_holdout = NOT_RUN`）。 | STATIC_PASS / RUNTIME_NOT_RUN |
+| R26 | `reverse-art-element-loop` Skill v05 與四份去識別設計文件提交至 `feat/handoff-20261224` 並全數通過 `prompt_linter.py` 0 FAIL。 | PASS |
+
+---
+
+## 13. 更新後 Legal Next（只讀直到 `GO`）與新對話開局指令
+
+- **Primary Next（待 Owner 下 `GO` 後擇一啟動）**：
+  1. **DIR-18 v04 L2 G3 破口收斂**：決定對 `v04_L2_light_neutral_only`（僅 G3 +4.96 超標 +1.96）採 0-credit 本機局部高光中性校色驗證，或再核准單次 2-credit L2 中性亮部重試；L2 獲核可後才進入 L3。
+  2. **HOF-CC P0 啟動**：依 `handoff/cinematography-contract-20261229` 啟動 CC01–CC12 最小型別化介面與 18 次 A/B/C＋Holdout 實驗準備。
+- **Secondary Next**：
+  - Film A 待續鏡頭（R04：S04/S09 替代策略與 S22 破曉俯拍關鍵影格）。
+  - Field-Route 補齊四案原場景／母版／時間線證據與 Blender MCP 實測（R24）。
+
+### Canonical Fresh-Session Execution Prompt（2026-12-29 版；替換為本提交之 commit-pinned URL）
+
+```markdown
+完整讀回以下固定 Commit 的 Soodles Handoff（零語意退化，不得以摘要取代原始契約，不得覆寫歷史版本）：
+- 本次交接主檔（§0–§13，R01–R26）：<使用本分支最新 commit-pinned URL>/docs/handoff/reverse-art-and-ablation/handoff.md
+- 上游前繼契約附錄版（H01–H32 含 §16 映射）：<使用本分支最新 commit-pinned URL>/docs/handoff/agentic-film-production/handoff.md
+- HOF-CC 攝影契約主檔（CC01–CC12，含 §18）：<使用 handoff/cinematography-contract-20261229 最新 commit-pinned URL>/docs/handoff/cinematography-contract/handoff.md
+- Step 4 已推送基準：origin/feat/no-prose-ablation-20261224（commit e22b0b609b97ca2e6cc55d220b7bbfae0cbcdb17）
+- 私有對照表（僅私有區，嚴禁進公開 Git）：handoff_private_crossref_20261229.md
+
+執行規則：
+1. 這一輪只讀不寫：完整讀回 R01–R26、H01–H32、硬性紅線與最新實測狀態，向我回報目前各線精確進度與合法 Primary Next。
+2. 在我明確回覆 GO 之前，不執行任何修改、生成、下載、commit、push 或刪除動作。
+3. 維持所有硬性紅線：0 未授權付費生成、不動 origin/main（f2e54ae）、公開 repo 強制 prompt_linter.py 0 FAIL、僅真實驗收才標 PASS，全程使用繁體中文（保留英文專有名詞與技術詞彙）。
+```
