@@ -8,7 +8,8 @@ and secret / private-path hygiene.
 
 Usage:
   python3 prompt_linter.py FILE [FILE ...] [--profile auto|prompt|keyframe|i2v|library]
-                          [--layer auto|L1|L2|L3] [--names PRIVATE_REGEX_FILE] [--json]
+                          [--layer auto|L1|L2|L3] [--names PRIVATE_REGEX_FILE]
+                          [--require-tone-targets] [--json]
 
 Profiles:
   prompt    generic generation prompt (length, token and hygiene checks)
@@ -80,6 +81,29 @@ PANEL_WORDS = re.compile(
 )
 NEGATED_BEFORE = re.compile(r"(?:\bno|\bnot|\bnever|\bwithout|\bzero)\s+(?:\w+\s+){0,3}$", re.I)
 
+PERCENTAGE = r"\b\d+(?:\.\d+)?\s*(?:%|percent\b)"
+LUMA_CUTOFF = re.compile(
+    r"\b(?:luma\s*(?:(?:below|under)\s+|<\s*)|(?:below|under)\s+(?:8-bit\s+)?luma\s+)\d+(?:\.\d+)?\b",
+    re.I,
+)
+CHANNEL_DIFFERENCE = re.compile(r"\b(?:R\s*[-−–]\s*B|red\s+minus\s+blue)\b", re.I)
+CHANNEL_BOUND = re.compile(
+    r"(?:[−-]\s*\d+(?:\.\d+)?\s*(?:to|and|[–—/])\s*\+?\s*\d+(?:\.\d+)?|"
+    r"(?:±|\+/-|≤|<=|at most|no more than)\s*\d+(?:\.\d+)?)",
+    re.I,
+)
+CHANNEL_SCOPES = {
+    "highlights": re.compile(r"\b(?:brightest|highlights?)\b", re.I),
+    # The explicit luma band is also used for G4 by the image scorer.
+    "midtones": re.compile(r"\bmid[- ]?tones?\b|\bluma\s+60\s*(?:[-−–—]|to)\s*180\b", re.I),
+}
+FRAME_SATURATION = r"\b(?:(?:mean|average|overall|global|full[- ]frame|frame|image)\s+)+saturation\b"
+SATURATION_TARGET = re.compile(
+    rf"{FRAME_SATURATION}[^,.;%]{{0,32}}?{PERCENTAGE}|{PERCENTAGE}\s+{FRAME_SATURATION}",
+    re.I,
+)
+
+
 HYGIENE: list[tuple[str, re.Pattern[str], str]] = [
     ("H1 private workspace path", re.compile(r"/workspace/|/home/[a-z0-9_-]+/|/mnt/[a-z]"),
      "replace the local path with a repository-relative path"),
@@ -107,6 +131,32 @@ def _positive_hits(pattern: re.Pattern[str], text: str) -> list[str]:
     return sorted(set(out))
 
 
+def tone_target_findings(text: str) -> list[Finding]:
+    """Check explicit quantitative specifications; image measurement is a separate check."""
+    statements = re.split(r"(?<=[.!?])\s+|;\s*|\n+", text)
+    quantified_scopes = set()
+    for statement in statements:
+        if not CHANNEL_DIFFERENCE.search(statement):
+            continue
+        scopes = {name for name, pattern in CHANNEL_SCOPES.items() if pattern.search(statement)}
+        if len(CHANNEL_BOUND.findall(statement)) >= len(scopes):
+            quantified_scopes.update(scopes)
+    checks = (
+        ("G2 near-black coverage", any(
+            LUMA_CUTOFF.search(statement) and re.search(PERCENTAGE, statement, re.I)
+            for statement in statements
+        ), "specify a percentage of the frame below an explicit luma cutoff"),
+        ("G3 highlight channel difference", "highlights" in quantified_scopes,
+         "specify a numeric red-minus-blue bound for highlights"),
+        ("G4 midtone channel difference", "midtones" in quantified_scopes,
+         "specify a numeric red-minus-blue bound for midtones"),
+        ("G5 saturation", any(SATURATION_TARGET.search(statement) for statement in statements),
+         "specify a percentage limit for mean frame saturation"),
+    )
+    return [Finding(f"TONE {name}", "PASS" if present else "FAIL", "", "" if present else fix)
+            for name, present, fix in checks]
+
+
 def detect_profile(path: str, text: str) -> Profile:
     if path.endswith(".md"):
         return "library"
@@ -129,6 +179,7 @@ def lint_text(
     profile: Profile = "auto",
     layer: Layer = "auto",
     names: str | None = None,
+    require_tone_targets: bool = False,
 ) -> list[Finding]:
     if profile == "auto":
         profile = detect_profile(path, text)
@@ -151,6 +202,9 @@ def lint_text(
         add("X2 protected names", not h, f"{len(h)} hit(s)", "replace each protected name with a description of the visible trait")
     else:
         skip("X2 protected names", "no --names list given (list stays private)")
+
+    if require_tone_targets:
+        out.extend(tone_target_findings(text))
 
     if profile == "library":
         return out
@@ -244,13 +298,16 @@ def main(argv: Sequence[str] | None = None) -> int:
     ap.add_argument("--profile", default="auto", choices=["auto", "prompt", "keyframe", "i2v", "library"])
     ap.add_argument("--layer", default="auto", choices=["auto", "L1", "L2", "L3"])
     ap.add_argument("--names")
+    ap.add_argument("--require-tone-targets", action="store_true",
+                    help="require quantitative G2–G5 prompt specifications")
     ap.add_argument("--json", action="store_true")
     a = ap.parse_args(argv)
     names = Path(a.names).read_text(encoding="utf-8").strip() if a.names else None
     report = {}
     failed = 0
     for f in a.files:
-        res = lint_file(Path(f), profile=a.profile, layer=a.layer, names=names)
+        res = lint_file(Path(f), profile=a.profile, layer=a.layer, names=names,
+                        require_tone_targets=a.require_tone_targets)
         report[f] = [asdict(r) for r in res]
         bad = [r for r in res if r.status == "FAIL"]
         failed += bool(bad)

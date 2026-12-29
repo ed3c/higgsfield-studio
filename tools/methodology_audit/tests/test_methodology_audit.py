@@ -155,6 +155,55 @@ def test_i2v_profile_skips_still_structure() -> None:
     assert {f.check for f in res if f.status == "SKIP"} >= {"L2 lock in first 3000", "SF single-frame structure"}
 
 
+TONE_SPEC = (
+    "Keep 60–75% of the frame below luma 26.",
+    "For the brightest highlights, keep mean R−B within −3 to +3.",
+    "Keep mean red minus blue within −5 to +5 in the midtones.",
+    "Mean frame saturation at or below 13%.",
+)
+
+
+@pytest.mark.parametrize(("position", "criterion"), enumerate(("G2", "G3", "G4", "G5")))
+def test_quantitative_tone_targets_require_each_measurement(position: int, criterion: str) -> None:
+    partial = "\n".join(line for index, line in enumerate(TONE_SPEC) if index != position)
+    failures = [result.check for result in PL.tone_target_findings(partial) if result.status == "FAIL"]
+    assert len(failures) == 1
+    assert failures[0].startswith(f"TONE {criterion} ")
+
+
+def test_qualitative_tone_description_does_not_supply_numeric_targets() -> None:
+    text = ("Near-black slate fills most of the room. Keep highlights and midtones neutral. "
+            "Saturation remains low. The opening occupies 13% of the frame at 4200 K. "
+            "The accent has 9% saturation.")
+    assert all(result.status == "FAIL" for result in PL.tone_target_findings(text))
+
+
+def test_channel_targets_accept_luma_band_and_distinguish_bounds() -> None:
+    text = ("The brightest 0.1% of pixels target mean R−B of −3 to +3, "
+            "and pixels at luma 60–180 target mean R−B of −5 to +5.")
+    results = {result.check: result.status for result in PL.tone_target_findings(text)}
+    assert results["TONE G2 near-black coverage"] == "FAIL"
+    assert results["TONE G3 highlight channel difference"] == "PASS"
+    assert results["TONE G4 midtone channel difference"] == "PASS"
+
+    incomplete = "Highlights target mean R−B ±3 and midtones remain neutral."
+    results = {result.check: result.status for result in PL.tone_target_findings(incomplete)}
+    assert results["TONE G4 midtone channel difference"] == "FAIL"
+
+
+def test_quantitative_tone_targets_are_opt_in_at_cli(tmp_path: Path) -> None:
+    prompt = tmp_path / "keyframe.txt"
+    prompt.write_text(VALID_L3, encoding="utf-8")
+    command = [sys.executable, str(HERE / "prompt_linter.py"), str(prompt), "--profile", "keyframe"]
+
+    assert subprocess.run(command, capture_output=True).returncode == 0
+    enforced = subprocess.run(command + ["--require-tone-targets"], capture_output=True, text=True)
+    assert enforced.returncode == 1
+    assert "TONE G2" in enforced.stdout
+    prompt.write_text(VALID_L3 + "\n" + "\n".join(TONE_SPEC), encoding="utf-8")
+    assert subprocess.run(command + ["--require-tone-targets"], capture_output=True).returncode == 0
+
+
 def test_cli_exit_codes(tmp_path: Path) -> None:
     ok = tmp_path / "ok.txt"
     ok.write_text(VALID_L3)
